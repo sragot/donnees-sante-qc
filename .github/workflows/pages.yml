@@ -1,0 +1,48 @@
+# Généré par la publication depuis le dépôt de travail : ne pas modifier ici.
+# Déploie sur GitHub Pages seulement les pages du site (racine et explorer/site/), pas les fichiers
+# bruts, qui restent consultables sur github.com (limite de 1 Go pour un site Pages).
+name: Déployer le site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deployer:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      # Clone partiel : ni l'historique ni les fichiers bruts ne sont téléchargés.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*.html
+            /menu.css
+            /explorer/site/
+          sparse-checkout-cone-mode: false
+      - name: Assembler le site
+        run: |
+          mkdir -p _site/explorer
+          cp ./*.html menu.css _site/
+          cp -a explorer/site _site/explorer/site
+          du -sh _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploiement
+        uses: actions/deploy-pages@v4

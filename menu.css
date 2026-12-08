@@ -1,0 +1,47 @@
+/* Menu et fil d'Ariane communs aux pages d'accueil et au visualiseur (généré par explorer/build_accueil.py) */
+nav.menu { background: #173d60; color: #fff; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+nav.menu.collant { position: sticky; top: 0; z-index: 10; }
+nav.menu .rangee { max-width: 1080px; margin: 0 auto; padding: 6px 16px; display: flex; flex-wrap: wrap;
+  align-items: center; gap: 2px 6px; }
+nav.menu.large .rangee { max-width: none; }
+nav.menu .marque { color: #fff; font-weight: 700; text-decoration: none; margin-right: auto; padding: 6px 0; }
+nav.menu ul { display: flex; flex-wrap: wrap; gap: 2px 4px; list-style: none; margin: 0; padding: 0; }
+nav.menu ul li a { display: block; color: #fff; text-decoration: none; padding: 5px 10px; border-radius: 6px; opacity: .88; }
+nav.menu ul li a:hover { opacity: 1; background: #ffffff1f; }
+nav.menu ul li a[aria-current="page"] { opacity: 1; background: #ffffff2e; font-weight: 600; }
+nav.menu li.ext a::after { content: " \2197"; font-size: .8em; }
+nav.menu ol.ariane { list-style: none; margin: 0; padding: 0 0 6px; font-size: 13px; display: flex; flex-wrap: wrap;
+  gap: 0 6px; color: #ffffffc0; }
+nav.menu ol.ariane li + li::before { content: "\203A"; margin-right: 6px; }
+nav.menu ol.ariane a { color: #fff; }
+nav.menu ol.ariane [aria-current] { color: #fff; }
+nav.menu a.licence { margin-left: auto; padding: 0 0 6px; font-size: 12px; color: #ffffffc0; text-decoration: none; }
+nav.menu a.licence:hover { color: #fff; text-decoration: underline; }
+nav.menu ul.principal > li { position: relative; }
+nav.menu li.groupe > a::after { content: " \25BE"; font-size: .75em; opacity: .8; }
+nav.menu li.groupe.actif > a { opacity: 1; background: #ffffff2e; font-weight: 600; }
+nav.menu ul.sous { display: none; position: absolute; top: 100%; left: 0; z-index: 30; min-width: 300px;
+  flex-direction: column; flex-wrap: nowrap; gap: 0; padding: 6px; background: #fff; border-radius: 8px;
+  box-shadow: 0 8px 24px #0003; }
+nav.menu li.groupe:nth-last-child(-n+2) > ul.sous { left: auto; right: 0; }
+nav.menu li.groupe:hover > ul.sous, nav.menu li.groupe:focus-within > ul.sous { display: flex; }
+nav.menu ul.sous li a { color: #173d60; opacity: 1; white-space: nowrap; }
+nav.menu ul.sous li a:hover { background: #e8eef5; }
+nav.menu ul.sous li a[aria-current="page"] { background: #e8eef5; }
+nav.menu ul.sous li.titre { padding: 6px 10px 2px; font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .05em; color: #5a6573; }
+nav.menu li.etiquette { margin-left: 8px; padding: 5px 2px 5px 12px; border-left: 1px solid #ffffff55; font-size: 11px;
+  text-transform: uppercase; letter-spacing: .06em; color: #ffffffb0; }
+nav.menu li.apres { margin-left: 8px; padding-left: 8px; border-left: 1px solid #ffffff55; }
+nav.menu .onglets { background: #ffffff14; }
+nav.menu .onglets .rubrique { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #ffffffc0;
+  margin-right: 6px; }
+nav.menu .onglets ul li a { font-size: 14px; padding: 3px 10px; }
+@media (max-width: 700px) {
+  nav.menu.collant { position: static; }
+  nav.menu ul { flex-wrap: nowrap; overflow-x: auto; width: 100%; font-size: 14px; scrollbar-width: thin; }
+  nav.menu ul li a { white-space: nowrap; padding: 4px 8px; }
+  nav.menu ul.sous { display: none !important; }
+  nav.menu li.etiquette { display: none; }
+}
+@media print { nav.menu { display: none; } }

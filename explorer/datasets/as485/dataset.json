@@ -1,0 +1,90 @@
+{
+  "id": "as485",
+  "titre": "AS-485",
+  "nom_explorateur": "Explorateur AS-485",
+  "form_nom": "Rapport statistique annuel des centres de réadaptation en déficience intellectuelle et en trouble du spectre de l'autisme (AS-485)",
+  "prefixe_export": "AS485",
+  "cle_citation": "as485",
+  "db": "as485.sqlite",
+  "source": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/rapports-statistiques-annuels",
+  "dossier_source": "AS485/",
+  "licence_donnees": "Fichiers du MSSS soumis aux conditions du MSSS ; transformation (gabarits, équivalences, corrections, données du visualiseur) sous CC BY 4.0, © Samuel Ragot (LICENCE-DONNEES.md)",
+  "licence_code": "MIT (LICENSE)",
+  "vues": [
+    {
+      "page": "index.html",
+      "menu": "Formulaire AS-485, page par page",
+      "titre": "Formulaire AS-485",
+      "sous_titre": "Rapport statistique annuel des centres de réadaptation en DI et TSA",
+      "rubrique": "brutes",
+      "entete": "Formulaire AS-485"
+    },
+    {
+      "page": "temps.html",
+      "menu": "Thèmes AS-485 (DI-TSA)",
+      "titre": "Thèmes AS-485",
+      "sous_titre": "Séries suivies d'un exercice à l'autre malgré les changements de formulaire",
+      "rubrique": "themes",
+      "entete": "Thèmes AS-485"
+    },
+    {
+      "page": "demographie.html",
+      "menu": "DI-TSA (AS-485)",
+      "titre": "Population desservie DI-TSA",
+      "sous_titre": "DI-TSA : usagers de l'AS-485 et population de l'ISQ",
+      "rubrique": "population",
+      "entete": "Population desservie"
+    }
+  ],
+  "themes": "explorer/themes.json",
+  "ruptures": [
+    {
+      "entre": [
+        "2010-2011",
+        "2011-2012"
+      ],
+      "familles": [
+        "2010-2011",
+        "2011-2013"
+      ],
+      "mode": "reliee_par_equivalences",
+      "avertissement": "Nouveau formulaire en 2011-2012 (pages 1A et 1B regroupées en page 1, page 6T devenue 6) : les cellules sont reliées par leurs libellés (equivalences/)."
+    },
+    {
+      "entre": [
+        "2012-2013",
+        "2013-2014"
+      ],
+      "familles": [
+        "2011-2013",
+        "2013-2015"
+      ],
+      "mode": "reliee_par_equivalences",
+      "avertissement": "Refonte du formulaire en 2013-2014 : groupes d'âge et structure des pages changent ; peu de cellules ont un équivalent sûr avant 2013-2014 (« · »). Les usagers des pages 4A/4B (avant) et 23 (après) ne couvrent pas les mêmes personnes (les admis sont exclus avant)."
+    },
+    {
+      "entre": [
+        "2014-2015",
+        "2015-2016"
+      ],
+      "familles": [
+        "2013-2015",
+        "2015-2023"
+      ],
+      "mode": "reliee_par_equivalences",
+      "avertissement": "Nouvelle numérotation en 2015-2016 (réforme des CISSS/CIUSSS). Aucun formulaire n'existe pour 2015-2016 à 2017-2018 : les libellés de ces années sont repris de Stats.xlsx et de la numérotation 2018 et suivantes."
+    },
+    {
+      "entre": [
+        "2022-2023",
+        "2023-2024"
+      ],
+      "familles": [
+        "2015-2023",
+        "2023-2025"
+      ],
+      "mode": "reliee_par_equivalences",
+      "avertissement": "Nouveau formulaire en 2023-2024 (pages 4, 4-1, 7, 8 et 20 absentes, titres et colonnes revus). En 2023-2024, les pages 9 à 15 du CSV publié sont reprises des PDF remplis ; en 2024-2025, les zéros ne sont pas publiés."
+    }
+  ]
+}

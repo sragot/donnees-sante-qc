@@ -1,0 +1,30 @@
+/* Page « tableau » des Contours financiers (contours.html) — complète style.css */
+
+/* marque visuelle de la rupture 2015-2016 → 2016-2017 entre deux colonnes d'exercices */
+table.form th.rupt, table.form td.rupt { border-left: 3px solid var(--alerte-trait); }
+
+/* écart en % d'un exercice à l'autre, sous la valeur (mode évolution) */
+table.form td.v .var { display: block; font-size: .85em; color: var(--doux); font-weight: normal; }
+
+/* cellule en doublon : valeurs listées dans l'infobulle, non additionnées */
+table.form td.v.doublon { background: var(--alerte); text-align: center; cursor: help; }
+/* valeur = somme des composantes d'une région (RSS 09 en 2024-2025, vue D) : détail en infobulle */
+table.form td.v.compose { cursor: help; }
+table.form td.v.compose sup { font-size: .7em; margin-left: .15em; color: var(--muted, #666); }
+
+/* ligne et colonne des grands totaux du fichier */
+table.form tr.total td { font-weight: 600; background: #fafbfc; }
+table.form th.total { background: #eef2f6; }
+
+/* tableau du taux de variation entre deux exercices choisis (mode évolution) */
+table.form.periode { width: auto; min-width: 60%; }
+.avis-periode { background: var(--alerte); border-left: 3px solid var(--alerte-trait); padding: .4em .7em; margin: .4em 0; }
+#lab-periode select { margin: 0 .2em; }
+
+/* page DI-TSA par catégorie (di-tsa.html) */
+table.form tr.categorie td { font-weight: 600; background: #fafbfc; }
+table.form tr.sous td.lib { padding-left: 1.6em; font-style: italic; }
+table.form tr.sous td.v { color: var(--doux); }
+table.form tr.ca td.lib { padding-left: 2.6em; font-size: .95em; }
+table.form tr.info td { color: var(--doux); }
+table.form td.u { color: var(--doux); white-space: nowrap; }

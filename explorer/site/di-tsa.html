@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dépenses DI-TSA par catégorie</title>
+<link rel="stylesheet" href="../../menu.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="contours.css">
+<script src="data/contours_di_tsa.js"></script>
+</head>
+<body>
+<!-- menu -->
+<nav class="menu large" aria-label="Menu principal">
+  <div class="rangee">
+    <a class="marque" href="../../index.html">Statistiques MSSS archivées</a>
+    <ul class="principal"><li><a href="../../index.html">Accueil</a></li><li class="groupe"><a href="../../rapports.html">Données brutes</a><ul class="sous"><li class="titre">Telles que publiées</li><li><a href="../../rapports.html">Rapports archivés (fichiers du MSSS)</a></li><li><a href="../../explorer/site/">Formulaire AS-485, page par page</a></li></ul></li><li class="etiquette" aria-hidden="true">Compilées</li><li class="groupe"><a href="../../explorer/site/demographie.html">Population desservie</a><ul class="sous"><li class="titre">Compilées</li><li><a href="../../explorer/site/demographie.html">DI-TSA (AS-485)</a></li></ul></li><li class="groupe"><a href="../../explorer/site/temps.html">Thèmes</a><ul class="sous"><li class="titre">Compilées</li><li><a href="../../explorer/site/temps.html">Thèmes AS-485 (DI-TSA)</a></li></ul></li><li class="groupe actif"><a href="../../explorer/site/contours.html?vue=D">Finances</a><ul class="sous"><li class="titre">Compilées</li><li><a href="../../explorer/site/contours.html?vue=D">Dépenses par programme et région</a></li><li><a href="../../explorer/site/contours.html?vue=C">Dépenses par programme et centre d&#x27;activités</a></li><li><a href="../../explorer/site/contours.html?vue=B">Soutien à domicile par programme et région</a></li><li><a href="../../explorer/site/contours.html?vue=A">Soutien à domicile par centre d&#x27;activités et région</a></li><li><a href="../../explorer/site/di-tsa.html" aria-current="page">Dépenses DI-TSA par catégorie</a></li></ul></li><li class="apres groupe"><a href="../../a-propos.html">À propos</a><ul class="sous"><li><a href="../../a-propos.html">À propos</a></li><li><a href="../../utiliser.html">Utiliser les données</a></li><li class="ext"><a href="https://github.com/sragot/donnees-sante-qc">Code et données sur GitHub</a></li></ul></li></ul>
+  </div>
+  <div class="rangee onglets"><span class="rubrique">Finances</span><ul aria-label="Pages de la rubrique Finances"><li><a href="../../explorer/site/contours.html?vue=D">Dépenses par programme et région</a></li><li><a href="../../explorer/site/contours.html?vue=C">Dépenses par programme et centre d&#x27;activités</a></li><li><a href="../../explorer/site/contours.html?vue=B">Soutien à domicile par programme et région</a></li><li><a href="../../explorer/site/contours.html?vue=A">Soutien à domicile par centre d&#x27;activités et région</a></li><li><a href="../../explorer/site/di-tsa.html" aria-current="page">Dépenses DI-TSA par catégorie</a></li></ul></div>
+  <div class="rangee"><ol class="ariane" aria-label="Fil d&#39;Ariane"><li><a href="../../index.html">Accueil</a></li><li><a href="../../explorer/site/contours.html?vue=D">Finances</a></li><li><a href="di-tsa.html">Dépenses DI-TSA par catégorie</a></li><li aria-current="page"><span id="ariane-detail"></span></li></ol><a class="licence" href="../../utiliser.html#statut">Site indépendant, non affilié au MSSS · Données CC BY 4.0 · code MIT</a></div>
+</nav>
+<!-- /menu -->
+<header class="barre">
+  <h1 id="titre-site">Dépenses en déficience intellectuelle et TSA <small>Contours financiers, regroupées par catégorie (regroupement de Samuel Ragot)</small></h1>
+  <form id="choix" class="choix" onsubmit="return false">
+    <label>Mesure
+      <select id="mesure">
+        <option value="montant">Montants ($)</option>
+        <option value="part">Part du total (%)</option>
+        <option value="variation">Variation annuelle (%)</option>
+      </select>
+    </label>
+    <label>Détail
+      <select id="detail">
+        <option value="categories">Grandes catégories</option>
+        <option value="ca">Grandes catégories et centres d'activités (codes MGF)</option>
+      </select>
+    </label>
+    <label>Taux de variation entre deux exercices <span><select id="de" aria-label="Exercice de départ"></select> → <select id="a" aria-label="Exercice d'arrivée"></select></span></label>
+  </form>
+  <div class="actions">
+    <button type="button" id="export">Exporter (CSV)</button>
+    <button type="button" id="lien">Copier le lien</button>
+    <button type="button" id="citer">Citer</button>
+  </div>
+</header>
+
+<main>
+  <div id="avis" class="avis" hidden></div>
+  <article id="feuille" class="feuille large" aria-live="polite"><p class="charge">Chargement…</p></article>
+</main>
+
+<dialog id="dlg-citer">
+  <h2>Citer cette vue</h2>
+  <p class="aide">Référence (style APA, à adapter)</p>
+  <pre id="cit-apa"></pre>
+  <button type="button" data-copie="cit-apa">Copier</button>
+  <p class="aide">BibTeX</p>
+  <pre id="cit-bib"></pre>
+  <button type="button" data-copie="cit-bib">Copier</button>
+  <p class="aide">Licence : données transformées sous <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>,
+    © Samuel Ragot. Créditez le MSSS pour les données et Samuel Ragot pour la transformation et le regroupement.</p>
+  <form method="dialog"><button>Fermer</button></form>
+</dialog>
+
+<footer class="pied">
+  <p><strong>Site indépendant, non affilié au ministère de la Santé et des Services sociaux ni au gouvernement du Québec, qui n'approuvent ni ne parrainent ce site.</strong> <a href="../../utiliser.html#statut">Statut et droits</a>.</p>
+  <p>Données : Ministère de la Santé et des Services sociaux du Québec, Contours financiers (dépenses par programme et
+    par centre d'activités) et formulaire AS-485 (usagers). Regroupement des centres d'activités et transformation :
+    Samuel Ragot, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>
+    (<code>LICENCE-DONNEES.md</code>). <span id="version"></span></p>
+</footer>
+<script src="di-tsa.js"></script>
+<script src="datawrapper.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+{
+  "id": "contours",
+  "type": "tableau",
+  "titre": "Contours financiers",
+  "nom_explorateur": "Explorateur des Contours financiers",
+  "source": "à compléter",
+  "dossier_source": "Contours financiers/",
+  "licence_donnees": "Fichiers du MSSS soumis aux conditions du MSSS ; transformation (gabarits, équivalences, corrections, données du visualiseur) sous CC BY 4.0, © Samuel Ragot (LICENCE-DONNEES.md)",
+  "licence_code": "MIT (LICENSE)",
+  "dimensions": {
+    "territoire": {
+      "niveaux": [
+        "quebec",
+        "rss"
+      ],
+      "libelles": "Québec (total du fichier) > RSS 01 à 18 ; en 2024-2025 seulement, SQ (Santé Québec – siège social, vue D) et NORD (« TOTAL régions 10, 17 et 18 », vue B, non ventilé). RSS 09 en 2024-2025, vue D : une ligne par gouverne (colonne composante), additionnées dans le site"
+    },
+    "programme": {
+      "niveaux": [
+        "programme"
+      ],
+      "nomenclature_par_periode": "noms stables constatés sur toute la période (Services généraux, Santé physique, Santé mentale, Santé publique, Soutien à l'autonomie des PA, Déficience intellectuelle et TSA, Déficience physique, Dépendances, Jeunes en difficulté, Administration, Soutien aux services, Gestion des bâtiments et des équipements pour la vue D ; les 7 programmes SAD plus « Ensemble des clientèles » pour la vue B avant 2016-2017)"
+    },
+    "mesure": {
+      "niveaux": [
+        "mesure"
+      ],
+      "libelles": "vue D : « depense » par programme et « GRAND TOTAL » ; vue B blocs-lignes : SOUS TOTAL SERVICES, ACTIVITÉS DE SOUTIEN, TOTAL SERVICES ET SOUTIEN, Organismes communautaires, GRAND TOTAL ; vue B matrice : « depense » par programme et « GRAND TOTAL »"
+    },
+    "centre_activites": {
+      "vues": [
+        "C"
+      ],
+      "niveaux": [
+        "quebec",
+        "centre_activites"
+      ],
+      "libelles": "Québec (total du fichier) > centre d'activités (code à 4 chiffres du MSSS ; OC et CNR-nn attribués par ce site)"
+    }
+  },
+  "mesures": [
+    {
+      "id": "montant",
+      "unite": "$",
+      "agregation": "somme",
+      "monnaie": "courant"
+    }
+  ],
+  "formes_par_periode": [
+    {
+      "de": "2013-2014",
+      "a": "2015-2016",
+      "vue_B": "blocs-lignes",
+      "vue_D": "matrice"
+    },
+    {
+      "de": "2016-2017",
+      "a": "2023-2024",
+      "vue_B": "matrice",
+      "vue_D": "matrice"
+    },
+    {
+      "de": "2024-2025",
+      "a": "2024-2025",
+      "vue_B": "matrice-revisee",
+      "vue_D": "matrice-revisee"
+    }
+  ],
+  "ruptures": [
+    {
+      "entre": [
+        "2015-2016",
+        "2016-2017"
+      ],
+      "vues": [
+        "B",
+        "D"
+      ],
+      "mode": "reliee_avec_avertissement",
+      "decide": true,
+      "motif": "Changement de forme des feuilles entre 2015-2016 et 2016-2017 (vue SAD : blocs-lignes → matrice) ; les noms des programmes sont identiques de part et d'autre. Décision de Samuel (2026-12-01) : relier les séries avec avertissement (voir explorer/docs/continuite-programmes.md).",
+      "decide_par": "Samuel Ragot",
+      "date_decision": "2026-12-01",
+      "avertissement": "Le total est continu d'un exercice à l'autre. En vue B, Santé publique tombe à 0 $ parce que le centre d'activités 7120 (intervention communautaire – SAD) est passé de Santé publique à Soutien à l'autonomie des PA en 2015-2016 (vérifié par centre d'activités, vues A et C). Santé mentale (+57 %, puis +28 %, sur de petits montants) reste sans cause vérifiée.",
+      "verifie": "2026-12-06 : Santé publique expliquée (reclassement de 7120), Santé mentale non expliquée (continuite-programmes.md §6)."
+    },
+    {
+      "entre": [
+        "2022-2023",
+        "2023-2024"
+      ],
+      "vues": [
+        "C"
+      ],
+      "mode": "reliee_avec_avertissement",
+      "decide": false,
+      "motif": "Refonte des centres d'activités en 2023-2024 : 65 codes ajoutés, 20 retirés (par ex. 6020, 6030, 7060 remplacés par des sous-codes). Les totaux par programme ne sont pas touchés (rapport_controle_ca.md §2).",
+      "avertissement": "Vue C : les centres d'activités ont été refondus en 2023-2024 (65 codes ajoutés, 20 retirés, codes scindés en sous-codes). La série d'un centre d'activités qui traverse 2022-2023 → 2023-2024 peut changer de contenu ; les totaux par programme ne sont pas touchés."
+    },
+    {
+      "entre": [
+        "2023-2024",
+        "2024-2025"
+      ],
+      "vues": [
+        "A"
+      ],
+      "mode": "reliee_avec_avertissement",
+      "decide": false,
+      "motif": "Vue A : nouvelle forme du fichier en 2024-2025 (univers des centres d'activités révisé, tableaux 1 et 2). Les colonnes de même code sont reliées ; 6170 et 6530 n'existent plus (6173/6174, 6531/6532).",
+      "avertissement": "Vue A : le fichier de 2024-2025 suit un univers de centres d'activités révisé. Les colonnes qui gardent leur code (6561, 7111, 7161…) sont reliées sans vérification de leur contenu ; 6170 (soins infirmiers) et 6530 (aide à domicile) sont remplacés par 6173/6174 et 6531/6532, sans correspondance directe."
+    },
+    {
+      "entre": [
+        "2023-2024",
+        "2024-2025"
+      ],
+      "vues": [
+        "DI"
+      ],
+      "mode": "reliee_avec_avertissement",
+      "decide": false,
+      "motif": "2024-2025 : nouvel univers de centres d'activités et lignes « Charges non réparties » (codes CNR-nn attribués par ce site), non classés dans le regroupement de Samuel.",
+      "avertissement": "En 2024-2025, environ 62 M$ (3,4 % du total) sont dans des centres d'activités nouveaux, surtout des « Charges non réparties » (rétroactivités, équité salariale, provisions), pas encore classés : catégorie « Non classé ». Les autres catégories en sont diminuées d'autant par rapport aux exercices précédents."
+    }
+  ],
+  "composantes": [
+    {
+      "exercice": "2024-2025",
+      "vue": "D",
+      "rss": "09",
+      "parties": [
+        "Santé Québec (CISSS de la Côte-Nord)",
+        "MSSS (CLSC Naskapi, établissement nordique)"
+      ],
+      "mode": "additionnees",
+      "decide": true,
+      "decide_par": "Samuel Ragot",
+      "date_decision": "2026-12-06",
+      "motif": "Le fichier 2024-2025 présente les établissements par gouverne ; la RSS 09 y figure donc sur deux lignes. Le CLSC Naskapi faisait déjà partie des établissements couverts en 2023-2024 (feuille « Info BD »), alors compris dans la seule ligne RSS 09.",
+      "note": "En 2024-2025 (vue D), la RSS 09 – Côte-Nord figure sur deux lignes du fichier, une par gouverne : Santé Québec (CISSS de la Côte-Nord) et MSSS (CLSC Naskapi, établissement nordique). Ce n'est pas un doublon. Les deux lignes sont additionnées pour que la série reste comparable à 2023-2024, où le CLSC Naskapi était déjà compris dans la seule ligne RSS 09. Les valeurs additionnées sont marquées « Σ » ; le détail est dans l'infobulle et l'export CSV."
+    },
+    {
+      "exercice": "2024-2025",
+      "vue": "A",
+      "rss": "03, 06, 09",
+      "parties": [
+        "Santé Québec",
+        "Établissements privés (AS-425)",
+        "Établissements nordiques (AS-425)"
+      ],
+      "mode": "additionnees",
+      "decide": true,
+      "decide_par": "Samuel Ragot",
+      "date_decision": "2026-12-06",
+      "motif": "Même règle que la RSS 09 de la vue D (décision du 6 déc. 2026).",
+      "note": "En 2024-2025, le fichier présente les régions par gouverne : Santé Québec, établissements privés (AS-425 : RSS 03, 06) et établissements nordiques (AS-425 : RSS 09, 17, 18). Une région présente dans deux sections est additionnée, comme la RSS 09 de la vue D ; les valeurs additionnées sont marquées « Σ », détail dans l'infobulle et l'export CSV."
+    }
+  ],
+  "notes_series": [
+    {
+      "vues": [
+        "B"
+      ],
+      "programme": "Santé publique",
+      "texte": "Santé publique (SAD) : la baisse à 0 $ dès 2015-2016 vient du reclassement du centre d'activités 7120 (intervention communautaire – SAD, environ 4 à 5 M$) de Santé publique vers Soutien à l'autonomie des PA ; le total du centre d'activités est continu (vue A). Ce n'est pas une baisse de services."
+    },
+    {
+      "vues": [
+        "B"
+      ],
+      "programme": "Santé mentale",
+      "texte": "Santé mentale (SAD) : hausses de +57 % en 2015-2016 et +28 % en 2016-2017 sur de petits montants (5 à 12 M$, moins de 1 % du SAD). La répartition du SAD par programme ne se reconstitue pas à partir des centres d'activités ; cause non vérifiée."
+    },
+    {
+      "vues": [
+        "D",
+        "C"
+      ],
+      "programme": "Santé publique",
+      "texte": "Santé publique, 2022-2023 : le pic (1 094 M$ contre 503 M$ l'année précédente) vient surtout de la pandémie : centres d'activités 4134 « Vaccination massive et urgente » (258 M$) et 7995 « Lutte à une pandémie » (265 M$), presque nuls dès 2023-2024 (vue C)."
+    }
+  ],
+  "vues": [
+    {
+      "page": "contours.html",
+      "menu": "Contours financiers",
+      "titre": "Contours financiers",
+      "sous_titre": "Dépenses par programme et région, par programme et centre d'activités, et soutien à domicile",
+      "rubrique": "finances",
+      "entrees": [
+        {
+          "vue": "D",
+          "menu": "Dépenses par programme et région"
+        },
+        {
+          "vue": "C",
+          "menu": "Dépenses par programme et centre d'activités"
+        },
+        {
+          "vue": "B",
+          "menu": "Soutien à domicile par programme et région"
+        },
+        {
+          "vue": "A",
+          "menu": "Soutien à domicile par centre d'activités et région"
+        }
+      ]
+    },
+    {
+      "page": "di-tsa.html",
+      "menu": "Dépenses DI-TSA par catégorie",
+      "titre": "Dépenses DI-TSA par catégorie",
+      "sous_titre": "Programme Déficience intellectuelle et TSA : dépenses regroupées par catégorie (regroupement de Samuel Ragot) et dépenses par usager",
+      "rubrique": "finances"
+    }
+  ],
+  "vues_types": {
+    "tableau": true,
+    "temporelle": true,
+    "formulaire": false,
+    "demographique": false
+  },
+  "corrections": "explorer/datasets/contours/corrections.csv",
+  "jeux_derives": [
+    {
+      "id": "contours-di-tsa",
+      "page": "di-tsa.html",
+      "script": "explorer/build_contours_di_tsa.py",
+      "fichiers": [
+        "categories_ca_di_tsa.csv",
+        "observations_di_tsa.csv",
+        "rapport_di_tsa.md",
+        "rapport_classeurs_samuel.md"
+      ],
+      "description": "Regroupement des centres d'activités DI-TSA en catégories (Samuel Ragot, extrait d'historique.xlsx, hors Git) appliqué à la vue C ; dépenses par usager (AS-485 p. 23 l. 3 col. 9). Les classeurs de Samuel ne servent qu'au regroupement et au contrôle (rapport_classeurs_samuel.md) ; les montants viennent des fichiers du MSSS."
+    }
+  ]
+}

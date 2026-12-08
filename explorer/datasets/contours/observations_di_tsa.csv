@@ -1,0 +1,724 @@
+jeu;exercice;serie;categorie;sous_categorie;ca;mesure;unite;valeur;calcul
+contours-di-tsa;2013-2014;categorie;Subventions;;;depense;$;26685203.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Subventions;Communautaire;;depense;$;26685203.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Hébergement;;;depense;$;490790876.13;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Hébergement;RI;;depense;$;230676441.2;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Hébergement;RTF;;depense;$;136470484.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Hébergement;Internat;;depense;$;23901584.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Hébergement;RRAAC;;depense;$;84634213.93;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Services;;;depense;$;359385830.28;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Services;Soins infirmiers;;depense;$;2027489.05;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Services;Scolaire;;depense;$;1888.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;sous_categorie;Services;SAD;;depense;$;14533286.93;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Médical;;;depense;$;3356866.84;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Familles;;;depense;$;21300520.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Sociopro;;;depense;$;22627626.1;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Admin;;;depense;$;52997127.52;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;categorie;Transport;;;depense;$;1101890.5;somme des CA de la catégorie (vue C)
+contours-di-tsa;2013-2014;ca;Hébergement;RI;5516;depense;$;212755333.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RTF;5526;depense;$;9900034.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RTF;5536;depense;$;126570450.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;;5546;depense;$;15108153.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RI;5556;depense;$;20944.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;Soins infirmiers;6173;depense;$;2025631.15824929;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;Soins infirmiers;6178;depense;$;1857.89189413995;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;Scolaire;6370;depense;$;1888.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RI;6430;depense;$;17900164.2049916;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;SAD;6531;depense;$;10910699.0672471;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;6561;depense;$;12105234.4064167;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Médical;;6800;depense;$;141278.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;6910;depense;$;173497.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;6920;depense;$;42221.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;Internat;6945;depense;$;23901584.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;7001;depense;$;27255330.89;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Sociopro;;7011;depense;$;7225291.1;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Sociopro;;7024;depense;$;6008056.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Sociopro;;7025;depense;$;9047863.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Sociopro;;7031;depense;$;346416.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RRAAC;7041;depense;$;83765674.9282;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Hébergement;RRAAC;7051;depense;$;868539.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Familles;;7082;depense;$;11230370.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Familles;;7083;depense;$;10070150.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;7101;depense;$;20974648.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;7107;depense;$;355060.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;SAD;7151;depense;$;3622587.86489204;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Admin;;7152;depense;$;3079923.55068862;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Médical;;7161;depense;$;893233.120847417;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Médical;;7162;depense;$;52229.9568362529;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Médical;;7163;depense;$;92094.7590801041;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Admin;;7180;depense;$;49917203.97;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Transport;;7392;depense;$;188130.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Transport;;7690;depense;$;913760.5;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;7999;depense;$;853982.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;8001;depense;$;4485752.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Services;;8050;depense;$;276577441.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Subventions;Communautaire;OC;depense;$;26685203.0;vue C, programme DI-TSA
+contours-di-tsa;2013-2014;ca;Médical;;6602;depense;$;2178031.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2013-2014;total;;;;total_msss;$;976067909.3693433;total DI-TSA du fichier (vue C)
+contours-di-tsa;2013-2014;total;;;;total_retenu;$;978245940.37;total DI-TSA + CA 6602
+contours-di-tsa;2013-2014;usagers;;;;usagers;usagers différents;32976;AS-485 p. 23 l. 3 col. 9, somme de 23 établissements
+contours-di-tsa;2013-2014;par_usager;;;;par_usager;$/usager;29665.39;total retenu / usagers
+contours-di-tsa;2014-2015;categorie;Subventions;;;depense;$;27189926.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Subventions;Communautaire;;depense;$;27189926.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Hébergement;;;depense;$;493310301.76;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Hébergement;RI;;depense;$;232595496.03;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Hébergement;RTF;;depense;$;142216378.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Hébergement;Internat;;depense;$;24150954.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Hébergement;RRAAC;;depense;$;79488931.73;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Services;;;depense;$;381057897.76;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Services;Soins infirmiers;;depense;$;2507293.3;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Services;Scolaire;;depense;$;4336.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;sous_categorie;Services;SAD;;depense;$;16032546.36;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Médical;;;depense;$;3766505.77;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Familles;;;depense;$;21021121.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Sociopro;;;depense;$;19752432.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Admin;;;depense;$;55484081.55;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;categorie;Transport;;;depense;$;1215699.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2014-2015;ca;Hébergement;RI;5516;depense;$;214925900.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RTF;5526;depense;$;10120916.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RTF;5536;depense;$;132095462.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;;5546;depense;$;14858542.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RI;5556;depense;$;15808.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;Soins infirmiers;6173;depense;$;2505274.58740572;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;Soins infirmiers;6178;depense;$;2018.7158989006;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;Scolaire;6370;depense;$;4336.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RI;6430;depense;$;17653788.0304953;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;SAD;6531;depense;$;12550935.8216746;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;6561;depense;$;13431279.0966084;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Médical;;6800;depense;$;155274.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;6910;depense;$;209598.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;6920;depense;$;204198.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;Internat;6945;depense;$;24150954.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;7001;depense;$;26080931.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Sociopro;;7011;depense;$;6723645.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Sociopro;;7024;depense;$;5067534.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Sociopro;;7025;depense;$;7620283.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Sociopro;;7031;depense;$;340970.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RRAAC;7041;depense;$;78607522.734;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Hébergement;RRAAC;7051;depense;$;881409.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Familles;;7082;depense;$;10764977.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Familles;;7083;depense;$;10256144.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;7101;depense;$;22891066.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;7107;depense;$;330204.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;SAD;7151;depense;$;3481610.53930431;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Admin;;7152;depense;$;2971956.55165685;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Médical;;7161;depense;$;1051080.71468625;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Médical;;7162;depense;$;100587.842326427;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Médical;;7163;depense;$;128908.214055891;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Admin;;7180;depense;$;52512125.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Transport;;7392;depense;$;157899.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Transport;;7690;depense;$;1057800.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;7999;depense;$;909379.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;8001;depense;$;4442058.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Services;;8050;depense;$;294015009.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Subventions;Communautaire;OC;depense;$;27189926.0;vue C, programme DI-TSA
+contours-di-tsa;2014-2015;ca;Médical;;6602;depense;$;2330655.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2014-2015;total;;;;total_msss;$;1000467309.8481126;total DI-TSA du fichier (vue C)
+contours-di-tsa;2014-2015;total;;;;total_retenu;$;1002797964.85;total DI-TSA + CA 6602
+contours-di-tsa;2014-2015;usagers;;;;usagers;usagers différents;33007;AS-485 p. 23 l. 3 col. 9, somme de 23 établissements
+contours-di-tsa;2014-2015;par_usager;;;;par_usager;$/usager;30381.37;total retenu / usagers
+contours-di-tsa;2015-2016;categorie;Subventions;;;depense;$;27601897.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Subventions;Communautaire;;depense;$;27601897.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Hébergement;;;depense;$;485161649.67;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Hébergement;RI;;depense;$;222941590.67;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Hébergement;RTF;;depense;$;145380355.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Hébergement;Internat;;depense;$;22874636.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Hébergement;RRAAC;;depense;$;76827170.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Services;;;depense;$;389481949.64;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Services;Soins infirmiers;;depense;$;2412675.65;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Services;Scolaire;;depense;$;1433539.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;sous_categorie;Services;SAD;;depense;$;17126820.9;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Médical;;;depense;$;3489091.06;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Familles;;;depense;$;21364207.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Sociopro;;;depense;$;16534500.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Admin;;;depense;$;54326731.51;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;categorie;Transport;;;depense;$;818479.67;somme des CA de la catégorie (vue C)
+contours-di-tsa;2015-2016;ca;Hébergement;RI;5516;depense;$;209707537.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RTF;5526;depense;$;9130335.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RTF;5536;depense;$;136250020.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;;5546;depense;$;17137898.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RI;5556;depense;$;437422.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;Soins infirmiers;6173;depense;$;2412421.6539770947;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;Soins infirmiers;6178;depense;$;254.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;Scolaire;6370;depense;$;1433539.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RI;6430;depense;$;12796631.665467942;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;SAD;6531;depense;$;13586054.293060314;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;6561;depense;$;13902180.730955286;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;6910;depense;$;216300.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;6920;depense;$;148367.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;Internat;6945;depense;$;22874636.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;7001;depense;$;26831479.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Sociopro;;7011;depense;$;4697396.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Sociopro;;7024;depense;$;4058395.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Sociopro;;7025;depense;$;7540068.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Sociopro;;7031;depense;$;238641.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RRAAC;7041;depense;$;76001080.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Hébergement;RRAAC;7051;depense;$;826090.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Familles;;7082;depense;$;10670255.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Familles;;7083;depense;$;10693952.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;7101;depense;$;23641360.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;7107;depense;$;317296.352978768;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;SAD;7151;depense;$;3540766.6073342185;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Admin;;7152;depense;$;4735463.42724164;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Admin;;7158;depense;$;239823.7031543406;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Médical;;7161;depense;$;1091381.0615215828;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Médical;;7162;depense;$;81392.8353825639;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Médical;;7163;depense;$;153339.16243907367;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Admin;;7180;depense;$;49348705.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Transport;;7392;depense;$;155893.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Transport;;7690;depense;$;662586.6749607599;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;8001;depense;$;4580653.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Services;;8050;depense;$;298871278.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Admin;;8110;depense;$;2739.37937410934;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Subventions;Communautaire;OC;depense;$;27601897.0;vue C, programme DI-TSA
+contours-di-tsa;2015-2016;ca;Médical;;6602;depense;$;2162978.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2015-2016;total;;;;total_msss;$;996615527.5478477;total DI-TSA du fichier (vue C)
+contours-di-tsa;2015-2016;total;;;;total_retenu;$;998778505.55;total DI-TSA + CA 6602
+contours-di-tsa;2015-2016;usagers;;;;usagers;usagers différents;32927;AS-485 p. 23 l. 3 col. 9, somme de 23 établissements
+contours-di-tsa;2015-2016;par_usager;;;;par_usager;$/usager;30333.12;total retenu / usagers
+contours-di-tsa;2016-2017;categorie;Subventions;;;depense;$;28243528.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Subventions;Communautaire;;depense;$;28243528.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Hébergement;;;depense;$;488333063.11;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Hébergement;RI;;depense;$;205554112.11;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Hébergement;RTF;;depense;$;163798089.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Hébergement;Internat;;depense;$;23335732.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Hébergement;RRAAC;;depense;$;77955938.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Services;;;depense;$;386543351.11;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Services;Soins infirmiers;;depense;$;2550735.26;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;sous_categorie;Services;SAD;;depense;$;16793031.39;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Médical;;;depense;$;3861172.07;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Familles;;;depense;$;21325329.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Sociopro;;;depense;$;19917274.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Admin;;;depense;$;58270841.49;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;categorie;Transport;;;depense;$;965918.78;somme des CA de la catégorie (vue C)
+contours-di-tsa;2016-2017;ca;Hébergement;RI;5516;depense;$;191530540.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RTF;5526;depense;$;9939658.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RTF;5536;depense;$;153858431.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;;5546;depense;$;17689192.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RI;5556;depense;$;508838.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;Soins infirmiers;6173;depense;$;2550735.25826882;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RI;6430;depense;$;13514734.113605;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;SAD;6531;depense;$;13195923.9244901;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;6561;depense;$;13683227.4541124;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;6910;depense;$;157531.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;6920;depense;$;120915.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;Internat;6945;depense;$;23335732.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;7001;depense;$;29676343.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Sociopro;;7011;depense;$;4669276.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Sociopro;;7024;depense;$;4082513.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Sociopro;;7025;depense;$;10642775.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Sociopro;;7031;depense;$;522710.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RRAAC;7041;depense;$;77182342.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Hébergement;RRAAC;7051;depense;$;773596.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Familles;;7082;depense;$;10793801.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Familles;;7083;depense;$;10531528.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;7101;depense;$;27011197.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;7107;depense;$;269387.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;SAD;7151;depense;$;3597107.47017656;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Admin;;7152;depense;$;7649491.85581749;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Admin;;7158;depense;$;196560.635343204;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Médical;;7161;depense;$;1122305.35664371;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Médical;;7162;depense;$;116806.405076323;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Médical;;7163;depense;$;163026.307980691;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Admin;;7180;depense;$;50424789.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Transport;;7392;depense;$;129538.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Transport;;7690;depense;$;836380.777059947;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;8001;depense;$;4782512.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Services;;8050;depense;$;291498472.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Subventions;Communautaire;OC;depense;$;28243528.0;vue C, programme DI-TSA
+contours-di-tsa;2016-2017;ca;Médical;;6602;depense;$;2459034.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2016-2017;total;;;;total_msss;$;1005001443.5585741;total DI-TSA du fichier (vue C)
+contours-di-tsa;2016-2017;total;;;;total_retenu;$;1007460477.56;total DI-TSA + CA 6602
+contours-di-tsa;2016-2017;usagers;;;;usagers;usagers différents;33499;AS-485 p. 23 l. 3 col. 9, somme de 22 établissements
+contours-di-tsa;2016-2017;par_usager;;;;par_usager;$/usager;30074.34;total retenu / usagers
+contours-di-tsa;2017-2018;categorie;Subventions;;;depense;$;31013632.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Subventions;Communautaire;;depense;$;31013632.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Hébergement;;;depense;$;520308600.08;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Hébergement;RI;;depense;$;212472836.08;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Hébergement;RTF;;depense;$;168093204.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Hébergement;Internat;;depense;$;29427575.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Hébergement;RRAAC;;depense;$;90055353.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Services;;;depense;$;393533563.67;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Services;Soins infirmiers;;depense;$;3633357.1;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;sous_categorie;Services;SAD;;depense;$;18251530.6;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Médical;;;depense;$;4135181.09;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Familles;;;depense;$;22373271.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Sociopro;;;depense;$;19818486.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Admin;;;depense;$;57927122.93;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;categorie;Transport;;;depense;$;760882.18;somme des CA de la catégorie (vue C)
+contours-di-tsa;2017-2018;ca;Hébergement;RI;5516;depense;$;196364608.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RTF;5526;depense;$;11053950.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RTF;5536;depense;$;157039254.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;;5546;depense;$;20259632.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RI;5556;depense;$;552871.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;Soins infirmiers;6173;depense;$;3633357.10402978;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RI;6430;depense;$;15555357.0849233;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;SAD;6531;depense;$;14328086.7236313;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;6561;depense;$;16451565.9671317;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;6910;depense;$;203813.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;6920;depense;$;127292.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;Internat;6945;depense;$;29427575.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;7001;depense;$;32345346.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Sociopro;;7011;depense;$;4201802.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Sociopro;;7024;depense;$;4313128.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Sociopro;;7025;depense;$;11176042.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Sociopro;;7031;depense;$;127514.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RRAAC;7041;depense;$;89212285.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Hébergement;RRAAC;7051;depense;$;843068.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Familles;;7082;depense;$;10756791.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Familles;;7083;depense;$;11616480.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;7101;depense;$;30468912.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;7107;depense;$;186359.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;SAD;7151;depense;$;3923443.8729433;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Admin;;7152;depense;$;5697213.16784197;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Admin;;7158;depense;$;289335.761797695;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Médical;;7161;depense;$;1284200.24648058;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Médical;;7162;depense;$;127015.530964091;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Médical;;7163;depense;$;182426.312104628;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Admin;;7180;depense;$;51940574.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Transport;;7392;depense;$;120081.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Transport;;7690;depense;$;640801.182704959;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;8001;depense;$;4549657.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Services;;8050;depense;$;287315731.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Subventions;Communautaire;OC;depense;$;31013632.0;vue C, programme DI-TSA
+contours-di-tsa;2017-2018;ca;Médical;;6602;depense;$;2541539.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2017-2018;total;;;;total_msss;$;1047329199.9545532;total DI-TSA du fichier (vue C)
+contours-di-tsa;2017-2018;total;;;;total_retenu;$;1049870738.95;total DI-TSA + CA 6602
+contours-di-tsa;2017-2018;usagers;;;;usagers;usagers différents;35218;AS-485 p. 23 l. 3 col. 9, somme de 22 établissements
+contours-di-tsa;2017-2018;par_usager;;;;par_usager;$/usager;29810.63;total retenu / usagers
+contours-di-tsa;2018-2019;categorie;Subventions;;;depense;$;34337515.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Subventions;Communautaire;;depense;$;34337515.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Hébergement;;;depense;$;541374695.21;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Hébergement;RI;;depense;$;223426562.21;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Hébergement;RTF;;depense;$;173104236.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Hébergement;Internat;;depense;$;28898493.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Hébergement;RRAAC;;depense;$;98316850.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Services;;;depense;$;420253035.88;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Services;Soins infirmiers;;depense;$;3201648.12;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;sous_categorie;Services;SAD;;depense;$;21801917.46;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Médical;;;depense;$;4083003.12;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Familles;;;depense;$;23364708.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Sociopro;;;depense;$;20449468.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Admin;;;depense;$;58157294.27;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;categorie;Transport;;;depense;$;728283.21;somme des CA de la catégorie (vue C)
+contours-di-tsa;2018-2019;ca;Hébergement;RI;5516;depense;$;205971036.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RTF;5526;depense;$;11682185.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RTF;5536;depense;$;161422051.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;;5546;depense;$;17628554.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RI;5556;depense;$;614080.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;Soins infirmiers;6173;depense;$;3201648.1170224026;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RI;6430;depense;$;16841446.213112533;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;SAD;6531;depense;$;17596282.641377136;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;6561;depense;$;18922212.296508905;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;6910;depense;$;193283.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;6920;depense;$;117297.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;Internat;6945;depense;$;28898493.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;7001;depense;$;32554609.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Sociopro;;7011;depense;$;4266352.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Sociopro;;7024;depense;$;3403013.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Sociopro;;7025;depense;$;12419478.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Sociopro;;7031;depense;$;360625.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RRAAC;7041;depense;$;97512996.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Hébergement;RRAAC;7051;depense;$;803854.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Familles;;7082;depense;$;10842236.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Familles;;7083;depense;$;12522472.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;7101;depense;$;37895933.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;7107;depense;$;250522.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;SAD;7151;depense;$;4205634.82147436;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Admin;;7152;depense;$;8802896.226305954;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Admin;;7158;depense;$;349118.04746225325;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Médical;;7161;depense;$;1365584.5902506476;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Médical;;7162;depense;$;164626.6701630178;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Médical;;7163;depense;$;262762.8599987156;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Admin;;7180;depense;$;49005280.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Transport;;7392;depense;$;108790.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Transport;;7690;depense;$;619493.2130401437;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;8001;depense;$;4836693.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Services;;8050;depense;$;300478921.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Subventions;Communautaire;OC;depense;$;34337515.0;vue C, programme DI-TSA
+contours-di-tsa;2018-2019;ca;Médical;;6602;depense;$;2290029.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2018-2019;total;;;;total_msss;$;1100457973.6967158;total DI-TSA du fichier (vue C)
+contours-di-tsa;2018-2019;total;;;;total_retenu;$;1102748002.7;total DI-TSA + CA 6602
+contours-di-tsa;2018-2019;usagers;;;;usagers;usagers différents;36040;AS-485 p. 23 l. 3 col. 9, somme de 19 établissements
+contours-di-tsa;2018-2019;par_usager;;;;par_usager;$/usager;30597.89;total retenu / usagers
+contours-di-tsa;2019-2020;categorie;Subventions;;;depense;$;40589118.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Subventions;Communautaire;;depense;$;40589118.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Hébergement;;;depense;$;576043619.25;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Hébergement;RI;;depense;$;230450934.25;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Hébergement;RTF;;depense;$;184731268.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Hébergement;Internat;;depense;$;28821425.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Hébergement;RRAAC;;depense;$;114438862.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Services;;;depense;$;444862463.8;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Services;Soins infirmiers;;depense;$;3530927.7;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;sous_categorie;Services;SAD;;depense;$;27059905.87;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Médical;;;depense;$;4801581.51;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Familles;;;depense;$;27893680.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Sociopro;;;depense;$;20320313.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Admin;;;depense;$;60486724.27;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;categorie;Transport;;;depense;$;752357.21;somme des CA de la catégorie (vue C)
+contours-di-tsa;2019-2020;ca;Hébergement;RI;5516;depense;$;210853860.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RTF;5526;depense;$;11230562.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RTF;5536;depense;$;173500706.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;;5546;depense;$;17601130.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RI;5556;depense;$;2129418.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;Soins infirmiers;6173;depense;$;3530927.69548752;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RI;6430;depense;$;17467656.2489926;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;SAD;6531;depense;$;21901813.3920911;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;6561;depense;$;21793586.2331386;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;6910;depense;$;119560.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;6920;depense;$;95156.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;Internat;6945;depense;$;28821425.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;7001;depense;$;33864106.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Sociopro;;7011;depense;$;4153359.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Sociopro;;7024;depense;$;2974576.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Sociopro;;7025;depense;$;12819878.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Sociopro;;7031;depense;$;372500.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RRAAC;7041;depense;$;113482595.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Hébergement;RRAAC;7051;depense;$;956267.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Familles;;7082;depense;$;12448765.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Familles;;7083;depense;$;15444915.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;7101;depense;$;41253721.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;SAD;7151;depense;$;5158092.47652025;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Admin;;7152;depense;$;9138730.89012367;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Admin;;7158;depense;$;385898.376807324;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Médical;;7161;depense;$;1542968.05421067;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Médical;;7162;depense;$;195127.136011921;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Médical;;7163;depense;$;302171.321688648;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Admin;;7180;depense;$;50962095.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Transport;;7392;depense;$;147941.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Transport;;7690;depense;$;604416.207089065;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;7986;depense;$;109746.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;8001;depense;$;4517431.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Services;;8050;depense;$;312518324.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Subventions;Communautaire;OC;depense;$;40589118.0;vue C, programme DI-TSA
+contours-di-tsa;2019-2020;ca;Médical;;6602;depense;$;2761315.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2019-2020;total;;;;total_msss;$;1172988542.0321615;total DI-TSA du fichier (vue C)
+contours-di-tsa;2019-2020;total;;;;total_retenu;$;1175749857.03;total DI-TSA + CA 6602
+contours-di-tsa;2019-2020;usagers;;;;usagers;usagers différents;37413;AS-485 p. 23 l. 3 col. 9, somme de 19 établissements
+contours-di-tsa;2019-2020;par_usager;;;;par_usager;$/usager;31426.24;total retenu / usagers
+contours-di-tsa;2020-2021;categorie;Subventions;;;depense;$;46170122.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Subventions;Communautaire;;depense;$;46170122.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Hébergement;;;depense;$;588471345.79;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Hébergement;RI;;depense;$;231317657.79;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Hébergement;RTF;;depense;$;180492063.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Hébergement;Internat;;depense;$;28562415.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Hébergement;RRAAC;;depense;$;129673925.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Services;;;depense;$;433750393.72;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Services;Soins infirmiers;;depense;$;3615647.87;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;sous_categorie;Services;SAD;;depense;$;36496513.23;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Médical;;;depense;$;7847787.4;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Familles;;;depense;$;28303418.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Sociopro;;;depense;$;13417638.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Admin;;;depense;$;53920749.35;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;categorie;Transport;;;depense;$;556572.21;somme des CA de la catégorie (vue C)
+contours-di-tsa;2020-2021;ca;Hébergement;RI;5516;depense;$;211842218.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RTF;5526;depense;$;11914725.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RTF;5536;depense;$;168577338.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;;5546;depense;$;18425285.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RI;5556;depense;$;1280365.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;Soins infirmiers;6173;depense;$;3615647.86986093;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RI;6430;depense;$;18195074.7887469;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;SAD;6531;depense;$;30251018.1378709;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;6561;depense;$;31349678.6203593;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;6910;depense;$;97091.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;6920;depense;$;100872.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;Internat;6945;depense;$;28562415.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;7001;depense;$;23634329.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Sociopro;;7011;depense;$;2915608.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Sociopro;;7024;depense;$;2398548.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Sociopro;;7025;depense;$;7860168.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Sociopro;;7031;depense;$;243314.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RRAAC;7041;depense;$;128677903.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Hébergement;RRAAC;7051;depense;$;996022.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Familles;;7082;depense;$;12171806.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Familles;;7083;depense;$;16131612.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;7101;depense;$;46134002.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;SAD;7151;depense;$;6245495.09423559;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Admin;;7152;depense;$;11090415.3520663;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;7161;depense;$;2258786.01444653;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;7162;depense;$;179999.289879034;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;7163;depense;$;380522.150312917;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;7164;depense;$;914085.946535805;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;7166;depense;$;284599.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Admin;;7180;depense;$;42830334.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Transport;;7392;depense;$;71831.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Transport;;7690;depense;$;484741.210478947;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;7986;depense;$;119313.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;8001;depense;$;4471030.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Services;;8050;depense;$;287731917.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Subventions;Communautaire;OC;depense;$;46170122.0;vue C, programme DI-TSA
+contours-di-tsa;2020-2021;ca;Médical;;6602;depense;$;3829795.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2020-2021;total;;;;total_msss;$;1168608231.474793;total DI-TSA du fichier (vue C)
+contours-di-tsa;2020-2021;total;;;;total_retenu;$;1172438026.47;total DI-TSA + CA 6602
+contours-di-tsa;2020-2021;usagers;;;;usagers;usagers différents;34998;AS-485 p. 23 l. 3 col. 9, somme de 19 établissements
+contours-di-tsa;2020-2021;par_usager;;;;par_usager;$/usager;33500.14;total retenu / usagers
+contours-di-tsa;2021-2022;categorie;Subventions;;;depense;$;46676500.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Subventions;Communautaire;;depense;$;46676500.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Hébergement;;;depense;$;686346640.6;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Hébergement;RI;;depense;$;283014922.6;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Hébergement;RTF;;depense;$;205706762.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Hébergement;Internat;;depense;$;29555393.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Hébergement;RRAAC;;depense;$;144918293.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Services;;;depense;$;503749646.32;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Services;Soins infirmiers;;depense;$;5049797.64;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;sous_categorie;Services;SAD;;depense;$;52485258.81;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Médical;;;depense;$;8721546.06;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Familles;;;depense;$;31512351.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Sociopro;;;depense;$;15974489.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Admin;;;depense;$;57332393.73;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;categorie;Transport;;;depense;$;689221.55;somme des CA de la catégorie (vue C)
+contours-di-tsa;2021-2022;ca;Hébergement;RI;5516;depense;$;259801089.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RTF;5526;depense;$;11989016.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RTF;5536;depense;$;193717746.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;;5546;depense;$;23151270.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RI;5556;depense;$;3069805.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;Soins infirmiers;6173;depense;$;5049797.637228567;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RI;6430;depense;$;20144028.601049364;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;SAD;6531;depense;$;45150838.48368301;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;6561;depense;$;33770223.87679221;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;6910;depense;$;43988.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;6920;depense;$;167303.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;Internat;6945;depense;$;29555393.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;7001;depense;$;27011826.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Sociopro;;7011;depense;$;4104613.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Sociopro;;7024;depense;$;2796250.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Sociopro;;7025;depense;$;8796024.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Sociopro;;7031;depense;$;277602.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RRAAC;7041;depense;$;143807608.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Hébergement;RRAAC;7051;depense;$;1110685.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Familles;;7082;depense;$;13281367.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Familles;;7083;depense;$;18230984.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;7101;depense;$;57634986.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;SAD;7151;depense;$;7334420.325766986;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Admin;;7152;depense;$;12430321.726917613;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;7161;depense;$;2543132.3591287127;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;7162;depense;$;244125.26042935307;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;7163;depense;$;459226.5249253119;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;7164;depense;$;1422377.915536746;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;7166;depense;$;312614.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Admin;;7180;depense;$;44902072.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Transport;;7392;depense;$;121494.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Transport;;7690;depense;$;567727.5514969882;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;7986;depense;$;68607.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;8001;depense;$;4311130.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Services;;8050;depense;$;323206526.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Subventions;Communautaire;OC;depense;$;46676500.0;vue C, programme DI-TSA
+contours-di-tsa;2021-2022;ca;Médical;;6602;depense;$;3740070.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2021-2022;total;;;;total_msss;$;1347262718.262955;total DI-TSA du fichier (vue C)
+contours-di-tsa;2021-2022;total;;;;total_retenu;$;1351002788.26;total DI-TSA + CA 6602
+contours-di-tsa;2021-2022;usagers;;;;usagers;usagers différents;35638;AS-485 p. 23 l. 3 col. 9, somme de 19 établissements
+contours-di-tsa;2021-2022;par_usager;;;;par_usager;$/usager;37909.05;total retenu / usagers
+contours-di-tsa;2022-2023;categorie;Subventions;;;depense;$;52056883.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Subventions;Communautaire;;depense;$;52056883.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Hébergement;;;depense;$;805331706.38;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Hébergement;RI;;depense;$;314293009.38;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Hébergement;RTF;;depense;$;216470363.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Hébergement;Internat;;depense;$;42124288.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Hébergement;RRAAC;;depense;$;207711276.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Services;;;depense;$;580210839.09;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Services;Soins infirmiers;;depense;$;7503890.07;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;sous_categorie;Services;SAD;;depense;$;66749389.06;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Médical;;;depense;$;11209952.58;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Familles;;;depense;$;33909631.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Sociopro;;;depense;$;18207974.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Admin;;;depense;$;64770410.85;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;categorie;Transport;;;depense;$;799691.4;somme des CA de la catégorie (vue C)
+contours-di-tsa;2022-2023;ca;Hébergement;RI;5516;depense;$;287990591.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RTF;5526;depense;$;12286976.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RTF;5536;depense;$;204183387.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;;5546;depense;$;24732770.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RI;5556;depense;$;2628746.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;Soins infirmiers;6173;depense;$;7503890.074123768;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RI;6430;depense;$;23673672.3795907;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;SAD;6531;depense;$;57849328.035598606;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;6542;depense;$;10929.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;6552;depense;$;6523.511530418161;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6561;depense;$;40758264.58912938;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6564;depense;$;7200.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6565;depense;$;456344.363421407;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6865;depense;$;1049774.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6910;depense;$;75860.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;6920;depense;$;110621.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;Internat;6945;depense;$;42124288.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;7001;depense;$;31094648.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Sociopro;;7011;depense;$;4590375.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Sociopro;;7024;depense;$;3279710.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Sociopro;;7025;depense;$;10004040.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Sociopro;;7031;depense;$;333849.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RRAAC;7041;depense;$;206591198.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Hébergement;RRAAC;7051;depense;$;1120078.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Familles;;7082;depense;$;14298251.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Familles;;7083;depense;$;19611380.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;7101;depense;$;70680972.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;SAD;7151;depense;$;8900061.023717416;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Admin;;7152;depense;$;14895252.847410183;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;7161;depense;$;3083880.915511911;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;7162;depense;$;234470.8545887132;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;7163;depense;$;565464.302840794;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;7164;depense;$;2363070.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;7166;depense;$;855630.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Admin;;7180;depense;$;49875158.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Transport;;7392;depense;$;109690.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Transport;;7690;depense;$;690001.4043807415;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;7986;depense;$;356022.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;8001;depense;$;4136480.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Services;;8050;depense;$;357231374.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Subventions;Communautaire;OC;depense;$;52056883.0;vue C, programme DI-TSA
+contours-di-tsa;2022-2023;ca;Médical;;6602;depense;$;4089984.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2022-2023;total;;;;total_msss;$;1562407104.3018441;total DI-TSA du fichier (vue C)
+contours-di-tsa;2022-2023;total;;;;total_retenu;$;1566497088.3;total DI-TSA + CA 6602
+contours-di-tsa;2022-2023;usagers;;;;usagers;usagers différents;36231;AS-485 p. 23 l. 3 col. 9, somme de 18 établissements
+contours-di-tsa;2022-2023;par_usager;;;;par_usager;$/usager;43236.37;total retenu / usagers
+contours-di-tsa;2023-2024;categorie;Subventions;;;depense;$;59447625.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Subventions;Communautaire;;depense;$;59447625.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Hébergement;;;depense;$;865696279.8;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Hébergement;RI;;depense;$;329025965.34;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Hébergement;RTF;;depense;$;215562412.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Hébergement;Internat;;depense;$;52834469.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Hébergement;RRAAC;;depense;$;233899385.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Services;;;depense;$;606245405.42;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Services;Soins infirmiers;;depense;$;7089746.19;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;sous_categorie;Services;SAD;;depense;$;79983569.58;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Médical;;;depense;$;12451872.09;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Familles;;;depense;$;36988692.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Sociopro;;;depense;$;17927820.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Admin;;;depense;$;73400712.81;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;categorie;Transport;;;depense;$;877751.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2023-2024;ca;Hébergement;RI;5516;depense;$;300721013.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RTF;5526;depense;$;13101432.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RTF;5536;depense;$;202460980.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;;5546;depense;$;32377099.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RI;5556;depense;$;5280684.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;;6120;depense;$;492641.4666500431;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;;6140;depense;$;1504308.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;Soins infirmiers;6173;depense;$;7089746.194112217;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6390;depense;$;13896.792033510663;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RI;6430;depense;$;23024268.337748144;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;SAD;6531;depense;$;69623420.57555474;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;6542;depense;$;2725.9012331698245;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;6552;depense;$;-8040.3268707381885;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6561;depense;$;43056044.15606617;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6565;depense;$;370204.9446359369;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;6805;depense;$;53702.4;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6865;depense;$;1564320.400009994;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6870;depense;$;55897.06329108667;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6880;depense;$;243524.4452429957;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6890;depense;$;499489.83947828534;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6910;depense;$;52296.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;6920;depense;$;166808.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;Internat;6945;depense;$;52834469.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;7001;depense;$;30495223.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Sociopro;;7011;depense;$;4280382.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Sociopro;;7024;depense;$;2938811.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Sociopro;;7025;depense;$;10376662.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Sociopro;;7031;depense;$;331965.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RRAAC;7041;depense;$;232537778.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Hébergement;RRAAC;7051;depense;$;1361607.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Familles;;7082;depense;$;14797986.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Familles;;7083;depense;$;22190706.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;7101;depense;$;80874723.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;SAD;7151;depense;$;10360149.006523494;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Admin;;7152;depense;$;15100294.814593324;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;7161;depense;$;2985857.7338828943;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;7162;depense;$;321582.3259723238;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;7163;depense;$;629286.1738369557;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;7164;depense;$;2929147.840544658;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;7166;depense;$;1184407.0432678685;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Admin;;7180;depense;$;58300418.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Transport;;7392;depense;$;108165.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Transport;;7690;depense;$;769585.9980322692;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;7986;depense;$;409318.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;8001;depense;$;4912265.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Services;;8050;depense;$;356458079.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Subventions;Communautaire;OC;depense;$;59447625.0;vue C, programme DI-TSA
+contours-di-tsa;2023-2024;ca;Médical;;6602;depense;$;4353203.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2023-2024;total;;;;total_msss;$;1668682955.1258397;total DI-TSA du fichier (vue C)
+contours-di-tsa;2023-2024;total;;;;total_retenu;$;1673036158.13;total DI-TSA + CA 6602
+contours-di-tsa;2023-2024;usagers;;;;usagers;usagers différents;37857;AS-485 p. 23 l. 3 col. 9, somme de 18 établissements
+contours-di-tsa;2023-2024;par_usager;;;;par_usager;$/usager;44193.57;total retenu / usagers
+contours-di-tsa;2024-2025;categorie;Subventions;;;depense;$;63585529.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Subventions;Communautaire;;depense;$;63585529.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Hébergement;;;depense;$;910540893.41;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Hébergement;RI;;depense;$;345955557.94;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Hébergement;RTF;;depense;$;233160040.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Hébergement;Internat;;depense;$;61631934.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Hébergement;RRAAC;;depense;$;224470685.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Services;;;depense;$;670864382.86;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Services;Soins infirmiers;;depense;$;8243402.0;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;sous_categorie;Services;SAD;;depense;$;106636715.42;somme des CA de la sous-catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Médical;;;depense;$;15559261.48;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Familles;;;depense;$;37431940.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Sociopro;;;depense;$;18740611.0;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Admin;;;depense;$;83274908.82;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Transport;;;depense;$;970719.96;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;categorie;Non classé;;;depense;$;62454076.05;somme des CA de la catégorie (vue C)
+contours-di-tsa;2024-2025;ca;Non classé;;4010;depense;$;218.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RI;5516;depense;$;313134489.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RTF;5526;depense;$;14071952.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RTF;5536;depense;$;219088088.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;;5546;depense;$;35429093.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RI;5556;depense;$;6635901.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;;6120;depense;$;3905824.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;;6140;depense;$;5987759.467407576;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;Soins infirmiers;6173;depense;$;8243402.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6390;depense;$;24328.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RI;6430;depense;$;26185167.938437782;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;SAD;6531;depense;$;96444944.9047498;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;6542;depense;$;20007.437362969686;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;6552;depense;$;5969.280496099273;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6561;depense;$;55444415.52613806;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6564;depense;$;527.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6565;depense;$;208462.78266049776;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;6805;depense;$;52.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6865;depense;$;3890399.079988124;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6870;depense;$;158230.62619499536;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6880;depense;$;27739.42185033577;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6890;depense;$;309515.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6910;depense;$;54378.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;6920;depense;$;272356.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;Internat;6945;depense;$;61631934.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;7001;depense;$;32688237.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Sociopro;;7011;depense;$;4408982.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Sociopro;;7024;depense;$;2871619.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Sociopro;;7025;depense;$;11192269.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Sociopro;;7031;depense;$;267741.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RRAAC;7041;depense;$;222974336.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Hébergement;RRAAC;7051;depense;$;1496349.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Familles;;7082;depense;$;14115650.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Familles;;7083;depense;$;23316290.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;7101;depense;$;93451038.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;7107;depense;$;0.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;7111;depense;$;112234.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;7112;depense;$;466127.08999999997;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;SAD;7151;depense;$;10191770.52;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Admin;;7152;depense;$;31223388.8204773;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;7161;depense;$;3344007.17;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;7162;depense;$;470166.1;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;7163;depense;$;687918.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;7164;depense;$;4174458.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;7166;depense;$;1771885.49489447;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Admin;;7180;depense;$;52051520.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Transport;;7392;depense;$;110994.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Transport;;7690;depense;$;859725.957813617;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;7910;depense;$;1236.7820585070956;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;7930;depense;$;80773.17761170838;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;7986;depense;$;559416.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;8001;depense;$;5325585.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Services;;8050;depense;$;363569638.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-03;depense;$;6608611.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-04;depense;$;896651.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-10;depense;$;10092533.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-14;depense;$;589035.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-16;depense;$;67440.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-22;depense;$;302476.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-24;depense;$;14275780.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-26;depense;$;6783466.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-27;depense;$;16428443.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-28;depense;$;5633239.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Non classé;;CNR-31;depense;$;115813.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Subventions;Communautaire;OC;depense;$;63585529.0;vue C, programme DI-TSA
+contours-di-tsa;2024-2025;ca;Médical;;6602;depense;$;5084798.0;vue C, programme Santé physique (ajout de Samuel)
+contours-di-tsa;2024-2025;total;;;;total_msss;$;1858337524.5781415;total DI-TSA du fichier (vue C)
+contours-di-tsa;2024-2025;total;;;;total_retenu;$;1863422322.58;total DI-TSA + CA 6602
+contours-di-tsa;2024-2025;usagers;;;;usagers;usagers différents;39128;AS-485 p. 23 l. 3 col. 9, somme de 18 établissements
+contours-di-tsa;2024-2025;par_usager;;;;par_usager;$/usager;47623.76;total retenu / usagers
