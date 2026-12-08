@@ -25,15 +25,12 @@ jobs:
       url: ${{ steps.deploiement.outputs.page_url }}
     steps:
       # Clone partiel : ni l'historique ni les fichiers bruts ne sont téléchargés.
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout: |
-            /*.html
-            /menu.css
-            /explorer/site/
-          sparse-checkout-cone-mode: false
+      - name: Récupérer les pages
+        run: |
+          git clone --filter=blob:none --no-checkout --depth 1 --branch "${GITHUB_REF_NAME:-main}" \
+            "https://github.com/$GITHUB_REPOSITORY.git" .
+          git sparse-checkout set --no-cone '/*.html' '/menu.css' '/explorer/site/'
+          git checkout
       - name: Assembler le site
         run: |
           mkdir -p _site/explorer
