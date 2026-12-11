@@ -9,6 +9,11 @@
    choisis (de → a : écart, variation en %, taux annuel moyen), comme dans la page des Contours. */
 "use strict";
 
+/* Langue de l'interface (explorer/site/i18n.js) : format des nombres et des dates */
+const LOCALE = (window.I18N && window.I18N.locale) || "fr-CA";
+const T = (s) => (window.I18N ? window.I18N.t(s) : s);
+const CIT = (s) => (window.I18N ? window.I18N.citation(s) : s);
+
 const SITE = window.SITE;
 const DS = SITE.datasets[SITE.courant];   // jeu courant (déclaration explorer/datasets/<id>/dataset.json)
 const NS = window[DS.prefixe_export];      // namespace des données exportées (window.AS485)
@@ -17,13 +22,13 @@ const POP = NS.population || { quebec: {}, regions: {}, annee: {}, statut: {} };
 const $ = (id) => document.getElementById(id);
 const PAGE = location.pathname.split("/").pop() || "index.html";
 const VUE = (DS.vues || []).find((v) => v.page === PAGE) || {};
-const NF = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 0 });
-const NFS = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 0, signDisplay: "exceptZero" });
-const NFS2 = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
-const NFP = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: "exceptZero" });
-const NFP2 = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
-const NF2 = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const PC = new Intl.NumberFormat("fr-CA", { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const NF = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 0 });
+const NFS = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 0, signDisplay: "exceptZero" });
+const NFS2 = new Intl.NumberFormat(LOCALE, { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+const NFP = new Intl.NumberFormat(LOCALE, { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: "exceptZero" });
+const NFP2 = new Intl.NumberFormat(LOCALE, { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+const NF2 = new Intl.NumberFormat(LOCALE, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const PC = new Intl.NumberFormat(LOCALE, { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const ANNEES = Object.keys(META.annees).sort();
 const FORM_NOM = DS.form_nom;
 
@@ -89,6 +94,7 @@ function urlEtat() {
   const p = new URLSearchParams({ annee: etat.annee, portee: etat.portee });
   if (etat.portee !== "quebec") p.set("id", etat.id);
   if (etat.de) { p.set("de", etat.de); p.set("a", etat.a); }
+  if (window.I18N && window.I18N.lang !== "fr") p.set("lang", window.I18N.lang);   // langue de l'interface
   return location.origin + location.pathname + "?" + p.toString();
 }
 function urlPage(annee, page) {
@@ -523,7 +529,7 @@ function exporter() {
 }
 function citations() {
   const auj = new Date();
-  const date = auj.toLocaleDateString("fr-CA", { day: "numeric", month: "long", year: "numeric" });
+  const date = auj.toLocaleDateString(LOCALE, { day: "numeric", month: "long", year: "numeric" });
   const url = urlEtat();
   const ver = META.commit ? ` (version ${META.commit})` : "";
   const per = `${ANNEES[0]} à ${ANNEES[ANNEES.length - 1]}`;
@@ -540,7 +546,7 @@ function citations() {
   url          = {${url}},
   urldate      = {${auj.toISOString().slice(0, 10)}}
 }`;
-  return { apa, bib };
+  return { apa: CIT(apa), bib: CIT(bib) };   // CIT : citation en anglais si l'interface l'est (i18n.js)
 }
 async function copier(t, bouton) {
   try {

@@ -11,6 +11,11 @@ const BRUTS_URL = "https://github.com/sragot/donnees-sante-qc/blob/main/";
    (est_total_fichier), jamais une somme de régions calculée côté page. */
 "use strict";
 
+/* Langue de l'interface (explorer/site/i18n.js) : format des nombres et des dates */
+const LOCALE = (window.I18N && window.I18N.locale) || "fr-CA";
+const T = (s) => (window.I18N ? window.I18N.t(s) : s);
+const CIT = (s) => (window.I18N ? window.I18N.citation(s) : s);
+
 const C = window.CONTOURS;
 const META = C.meta;          // métadonnées du jeu (dataset.json + commit git)
 const OBS = C.obs;            // clé "exercice|vue|programme|mesure|rss" -> valeur, ou liste de valeurs (doublon)
@@ -43,11 +48,11 @@ function lienMGF(code) {
   return f ? ` <a class="mgf" href="${BRUTS_URL}${encodeURI(f)}" title="Fiche ${esc(String(code).slice(0, 4))} du Manuel de gestion financière (PDF)">MGF</a>` : "";
 }
 
-const NF0 = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 0 });   // montants à l'écran, sans décimales
-const NF2 = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 2 });   // infobulle des doublons
-const NFS = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 0, signDisplay: "exceptZero" }); // écarts en $
-const NFP2 = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" }); // TCAM
-const NFP = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 1, signDisplay: "exceptZero" }); // écarts en %
+const NF0 = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 0 });   // montants à l'écran, sans décimales
+const NF2 = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 2 });   // infobulle des doublons
+const NFS = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 0, signDisplay: "exceptZero" }); // écarts en $
+const NFP2 = new Intl.NumberFormat(LOCALE, { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" }); // TCAM
+const NFP = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 1, signDisplay: "exceptZero" }); // écarts en %
 
 const EXERCICES = META.exercices;                 // triés : 2013-2014 … 2024-2025
 const TERRITOIRES = META.territoires;             // [{rss:"", nom:"Québec"}, {rss:"01",…}, …]
@@ -162,6 +167,7 @@ function urlEtat() {
   if (etat.mode === "evolution" && etat.de) { p.set("de", etat.de); p.set("a", etat.a); }
   if (etat.prog) p.set("prog", etat.prog);
   if (etat.reg && etat.mode === "exercice" && etat.vue !== "C") p.set("region", etat.reg);
+  if (window.I18N && window.I18N.lang !== "fr") p.set("lang", window.I18N.lang);   // langue de l'interface
   return location.origin + location.pathname + "?" + p.toString();
 }
 
@@ -667,7 +673,7 @@ function nomFichier() {
 
 function citations() {
   const auj = new Date();
-  const date = auj.toLocaleDateString("fr-CA", { day: "numeric", month: "long", year: "numeric" });
+  const date = auj.toLocaleDateString(LOCALE, { day: "numeric", month: "long", year: "numeric" });
   const url = urlEtat();
   const ver = META.commit ? ` (version ${META.commit})` : "";
   const detail = etat.mode === "exercice"
@@ -687,7 +693,7 @@ function citations() {
   urldate      = {${auj.toISOString().slice(0, 10)}},
   note         = {Données transformées sous licence CC BY 4.0}
 }`;
-  return { apa, bib };
+  return { apa: CIT(apa), bib: CIT(bib) };   // CIT : citation en anglais si l'interface l'est (i18n.js)
 }
 
 async function copier(t, bouton) {

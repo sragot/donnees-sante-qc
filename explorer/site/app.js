@@ -5,6 +5,11 @@
    dans le registre window.SITE (data/site.js, généré depuis explorer/datasets/). */
 "use strict";
 
+/* Langue de l'interface (explorer/site/i18n.js) : format des nombres et des dates */
+const LOCALE = (window.I18N && window.I18N.locale) || "fr-CA";
+const T = (s) => (window.I18N ? window.I18N.t(s) : s);
+const CIT = (s) => (window.I18N ? window.I18N.citation(s) : s);
+
 const SITE = window.SITE;
 const DS = SITE.datasets[SITE.courant];   // jeu courant (déclaration explorer/datasets/<id>/dataset.json)
 const NS = window[DS.prefixe_export];      // namespace des données exportées (window.AS485)
@@ -13,7 +18,7 @@ const PAGE = location.pathname.split("/").pop() || "index.html";
 const VUE = (DS.vues || []).find((v) => v.page === PAGE) || {};
 
 const $ = (id) => document.getElementById(id);
-const NF = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 2 });
+const NF = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 2 });
 const FORM_NOM = DS.form_nom;
 const ANNEES = Object.keys(META.annees).sort();
 
@@ -71,6 +76,7 @@ function urlEtat() {
   const p = new URLSearchParams({ annee: etat.annee, portee: etat.portee });
   if (etat.portee !== "quebec") p.set("id", etat.id);
   if (etat.page) p.set("page", etat.page);
+  if (window.I18N && window.I18N.lang !== "fr") p.set("lang", window.I18N.lang);   // langue de l'interface
   return location.origin + location.pathname + "?" + p.toString();
 }
 
@@ -274,16 +280,16 @@ function rendre() {
       ${etat.portee !== "etab" ? `<span class="etiq"> · établissements agrégés :</span> ${courant.etabs.length}` : ""}</div>
     <div class="code etiq">Famille de formulaire ${esc(ann.famille)}</div>
   </div>`;
-  h += `<h2 class="titre-page">${esc(s.titre || "")}</h2>`;
+  h += `<h2 class="titre-page" translate="no">${esc(s.titre || "")}</h2>`;
   if (!s.blocs.length) h += `<p class="charge">Aucune donnée pour cette page.</p>`;
   for (const b of s.blocs) {
     const mu = b.hors ? { mode: "bloc", unite: "" } : modeUnites(etat.page, b);
     const uniteBloc = mu.mode === "bloc" && mu.unite ? ` <span class="u">Unité : ${esc(mu.unite)}</span>` : "";
     h += `<section class="bloc${b.hors ? " hors" : ""}">`;
-    if (b.titre || uniteBloc) h += `<h3>${esc(b.titre || "")}${uniteBloc}</h3>`;
+    if (b.titre || uniteBloc) h += `<h3><span translate="no">${esc(b.titre || "")}</span>${uniteBloc}</h3>`;
     h += `<table class="form"><thead><tr><th>Description</th><th class="no">Ligne</th>`;
     if (mu.mode === "ligne") h += `<th class="unite">Unité</th>`;
-    for (const c of b.colonnes) h += `<th>${esc(b.entetes[c] || "")}</th>`;
+    for (const c of b.colonnes) h += `<th translate="no">${esc(b.entetes[c] || "")}</th>`;
     h += `</tr><tr class="nums"><th></th><th class="no"></th>`;
     if (mu.mode === "ligne") h += `<th></th>`;
     for (const c of b.colonnes)
@@ -292,10 +298,10 @@ function rendre() {
     let groupe = null;
     for (const l of b.lignes) {
       if (l.groupe && l.groupe !== groupe) {
-        h += `<tr class="groupe"><td colspan="${b.colonnes.length + 2 + (mu.mode === "ligne")}">${esc(l.groupe)}</td></tr>`;
+        h += `<tr class="groupe" translate="no"><td colspan="${b.colonnes.length + 2 + (mu.mode === "ligne")}">${esc(l.groupe)}</td></tr>`;
       }
       groupe = l.groupe;
-      h += `<tr><td class="lib">${esc(l.libelle || `Ligne ${l.no}`)}</td><td class="no">${String(l.no).padStart(2, "0")}</td>`;
+      h += `<tr><td class="lib" translate="no">${esc(l.libelle || `Ligne ${l.no}`)}</td><td class="no">${String(l.no).padStart(2, "0")}</td>`;
       if (mu.mode === "ligne") h += `<td class="unite">${esc(uniteCellule(etat.page, l.no, b.colonnes[0]))}</td>`;
       for (const c of b.colonnes)
         h += valeurHTML(cells[`${l.no}.${c}`], `${l.no}.${c}`, b.hors ? "" : uniteCellule(etat.page, l.no, c), mu.mode === "cellule");
@@ -436,7 +442,7 @@ function nomFichier(suffixe) {
 /* ---------- citation ---------- */
 function citations() {
   const auj = new Date();
-  const date = auj.toLocaleDateString("fr-CA", { day: "numeric", month: "long", year: "numeric" });
+  const date = auj.toLocaleDateString(LOCALE, { day: "numeric", month: "long", year: "numeric" });
   const url = urlEtat();
   const ver = META.commit ? ` (version ${META.commit})` : "";
   const titre = `${FORM_NOM}, exercice ${etat.annee}, page ${etat.page}, ${nomEntite()}`;
@@ -452,7 +458,7 @@ function citations() {
   urldate      = {${auj.toISOString().slice(0, 10)}},
   note         = {Exercice financier ${etat.annee}. Données transformées sous licence CC BY 4.0}
 }`;
-  return { apa, bib };
+  return { apa: CIT(apa), bib: CIT(bib) };   // CIT : citation en anglais si l'interface l'est (i18n.js)
 }
 async function copier(t, bouton) {
   try {

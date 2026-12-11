@@ -28,15 +28,17 @@
   }
   const net = (s) => String(s || "").replace(/\s+/g, " ").trim();
   // « Unité : usagers » (bloc) → « usagers »
-  const sansEtiquette = (u) => u.replace(/^unités?\s*:\s*/i, "");
+  const sansEtiquette = (u) => u.replace(/^(unités?|units?)\s*:\s*/i, "");
 
-  /* Nombre affiché à l'écran (format fr-CA) → nombre brut, ou null s'il n'y en a pas */
+  /* Nombre affiché à l'écran (format fr-CA ou en-CA) → nombre brut, ou null s'il n'y en a pas */
   function nombre(t) {
     let s = t.replace(ESPACES, "").replace(/[≈~*Σ]/g, "").replace(/[−‒–]/g, "-");
     let suffixe = "";
     const m = s.match(/(\$|%|‰)$/);
     if (m) { suffixe = m[1]; s = s.slice(0, -1); }
-    s = s.replace(/^\+/, "").replace(",", ".");
+    // fr-CA : « 1 234,5 » ; en-CA (interface anglaise, explorer/site/i18n.js) : « 1,234.5 »
+    s = s.replace(/^\+/, "");
+    s = window.I18N && window.I18N.lang === "en" ? s.replace(/,/g, "") : s.replace(",", ".");
     return /^-?\d+(\.\d+)?$/.test(s) ? { v: s, suffixe } : null;
   }
 

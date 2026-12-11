@@ -8,6 +8,11 @@
    dans le registre window.SITE, généré depuis explorer/datasets/. */
 "use strict";
 
+/* Langue de l'interface (explorer/site/i18n.js) : format des nombres et des dates */
+const LOCALE = (window.I18N && window.I18N.locale) || "fr-CA";
+const T = (s) => (window.I18N ? window.I18N.t(s) : s);
+const CIT = (s) => (window.I18N ? window.I18N.citation(s) : s);
+
 const SITE = window.SITE;
 const DS = SITE.datasets[SITE.courant];   // jeu courant (déclaration explorer/datasets/<id>/dataset.json)
 const NS = window[DS.prefixe_export];      // namespace des données exportées (window.AS485)
@@ -16,7 +21,7 @@ const SER = NS.series;
 const $ = (id) => document.getElementById(id);
 const PAGE = location.pathname.split("/").pop() || "index.html";
 const VUE = (DS.vues || []).find((v) => v.page === PAGE) || {};
-const NF = new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 2 });
+const NF = new Intl.NumberFormat(LOCALE, { maximumFractionDigits: 2 });
 const ANNEES = Object.keys(META.annees).sort();
 const THEMES = SER.themes.themes;
 const NON_ADDITIF = /moyen|médian|median|durée|duree|taux|délai|delai|%/i;
@@ -92,6 +97,7 @@ function urlEtat() {
   else p.set("serie", etat.serie);
   p.set("portee", etat.portee);
   if (etat.portee !== "quebec") p.set("id", etat.id);
+  if (window.I18N && window.I18N.lang !== "fr") p.set("lang", window.I18N.lang);   // langue de l'interface
   return location.origin + location.pathname + "?" + p.toString();
 }
 function urlPage(annee, page) {
@@ -477,10 +483,10 @@ function exporter() {
 }
 function citations() {
   const auj = new Date();
-  const date = auj.toLocaleDateString("fr-CA", { day: "numeric", month: "long", year: "numeric" });
+  const date = auj.toLocaleDateString(LOCALE, { day: "numeric", month: "long", year: "numeric" });
   const url = urlEtat();
   const ver = META.commit ? ` (version ${META.commit})` : "";
-  const quoi = etat.vue === "serie" ? `série ${etat.serie}` : `thème « ${THEMES.find((t) => t.id === etat.theme).titre} »`;
+  const quoi = etat.vue === "serie" ? `série ${etat.serie}` : `thème « ${T(THEMES.find((t) => t.id === etat.theme).titre)} »`;
   const per = `${ANNEES[0]} à ${ANNEES[ANNEES.length - 1]}`;
   const titre = `${FORM_NOM}, exercices ${per}, ${quoi}, ${nomEntite()}`;
   const apa = `Ministère de la Santé et des Services sociaux du Québec. (${ANNEES[0].slice(0, 4)}-${ANNEES[ANNEES.length - 1].slice(5)}). ` +
@@ -494,7 +500,7 @@ function citations() {
   url          = {${url}},
   urldate      = {${auj.toISOString().slice(0, 10)}}
 }`;
-  return { apa, bib };
+  return { apa: CIT(apa), bib: CIT(bib) };   // CIT : citation en anglais si l'interface l'est (i18n.js)
 }
 async function copier(t, bouton) {
   try {
