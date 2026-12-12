@@ -11,7 +11,9 @@
        « textes » : texte français → texte anglais ;
        « motifs » : texte avec {variables} (ex. « Page {p} ») → traduction, variables traduites à leur tour ;
        « html »   : contenu HTML d'un élément (texte avec liens, <code>…) → HTML anglais.
-   - Rien n'est traduit dans un élément marqué translate="no" : libellés officiels des formulaires,
+   - Les libellés officiels des formulaires sont marqués data-i18n="formulaire" : traduits par les règles
+     de la section « formulaires » (expressions), avec le libellé français en infobulle.
+   - Rien d'autre n'est traduit dans un élément marqué translate="no" :
      noms d'établissements, données.
    - Les scripts des pages utilisent I18N.locale pour formater les nombres et les dates, et
      I18N.t(texte) pour les textes qui ne passent pas par la page (CSV, presse-papier, citations).
@@ -32,7 +34,7 @@
   }
   document.documentElement.lang = lang;
 
-  const dico = { textes: new Map(), motifs: [], html: new Map(), citations: [] };
+  const dico = { textes: new Map(), motifs: [], html: new Map(), citations: [], formulaires: new Map(), rxForm: null };
   const manquants = new Set();
   let silenceActif = false;
   const produits = new Set();   // traductions déjà posées (le relevé ne les note pas comme manquantes)
@@ -44,8 +46,10 @@
   function t(s) {
     if (lang === "fr" || s == null) return s;
     const n = norm(s);
+    if (/^\d\d\d\d-\d\d\d\d à \d\d\d\d-\d\d\d\d$/.test(n)) return note(n.replace(" à ", " to "));
     if (!n || !/[A-Za-zÀ-ÿ]{2}/.test(n)) return s;
     if (dico.textes.has(n)) return note(dico.textes.get(n));
+    if (dejaTraduits.has(n)) return s;
     for (const m of dico.motifs) {
       const r = m.re.exec(n);
       if (r) {
@@ -65,7 +69,13 @@
     const tiret = n.indexOf(" – ");
     if (tiret > 0) {
       const tete = n.slice(0, tiret), tr = t(tete);
-      if (tr !== tete) return note(tr + " – " + t(n.slice(tiret + 3)));
+      if (tr !== tete || /^Page \S+$/.test(tete)) {
+        const reste = n.slice(tiret + 3), trr = t(reste);
+        // « Page 10 – TITRE DU FORMULAIRE » (liste des pages) : le titre suit les règles des formulaires
+        const sortie = tr + " – " + (trr === reste && /^Page /.test(tete) ? formulaire(reste) : trr);
+        if (/^Page /.test(tete)) dejaTraduits.add(norm(sortie));
+        return note(sortie);
+      }
     }
     if (collecte && !silenceActif && !produits.has(n)) manquants.add(n);
     return s;
@@ -79,6 +89,60 @@
     if (tr === n) return null;
     const avant = original.match(/^\s*/)[0], apres = original.match(/\s*$/)[0];
     return avant + tr + apres;
+  }
+
+
+  /* ---------- libellés des formulaires (section « formulaires ») ----------
+     Les libellés officiels (titres, colonnes, lignes) ont des centaines de variantes, souvent abîmées par l'OCR.
+     On les traduit expression par expression, la plus longue d'abord ; la casse suit le texte source
+     (TOUT EN MAJUSCULES reste en majuscules). Le libellé français reste en infobulle. */
+  const LETTRE = "A-Za-zÀ-ÿ";
+  const cleForm = (s) => s.toLowerCase().replace(/’/g, "'").replace(/\s*([-–/])\s*/g, "$1").replace(/–/g, "-").replace(/\s+/g, " ").trim();
+  function motifForm(fr) {
+    let out = "";
+    for (const ch of fr) {
+      if (ch === " ") out += "\\s+";
+      else if (ch === "-" || ch === "–") out += "\\s*[-–]\\s*";
+      else if (ch === "'" || ch === "’") out += "['’]";
+      else if (ch === "/") out += "\\s*/\\s*";
+      else out += ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+    return out;
+  }
+  function casse(src, en) {
+    const lettres = src.replace(new RegExp("[^" + LETTRE + "]", "g"), "");
+    if (lettres.length >= 2 && lettres === lettres.toUpperCase()) return en.toUpperCase();
+    if (src[0] === src[0].toUpperCase() && src[0] !== src[0].toLowerCase()) return en[0].toUpperCase() + en.slice(1);
+    const mot = en.split(" ")[0];
+    if ((mot.match(/[A-Z]/g) || []).length >= 2 || /^(March|April|Québec)$/.test(mot)) return en;
+    return en[0].toLowerCase() + en.slice(1);
+  }
+  const dejaTraduits = new Set();   // sorties de formulaire() : jamais retraduites (« internat » → « … (internat) »)
+  function formulaire(s) {
+    if (lang === "fr" || s == null || !dico.formulaires.size || dejaTraduits.has(norm(s))) return s;
+    if (!dico.rxForm) {
+      const ordre = [...new Set([...dico.formulaires.keys()])].sort((a, b) => b.length - a.length);
+      dico.rxForm = new RegExp("(?<![" + LETTRE + "])(?:" + ordre.map(motifForm).join("|") + ")(?![" + LETTRE + "])", "giu");
+    }
+    const out = s.replace(dico.rxForm, (m) => {
+      const en = dico.formulaires.get(cleForm(m));
+      return en === undefined ? m : casse(m, en);
+    });
+    dejaTraduits.add(norm(out));
+    return out;
+  }
+  function traduireFormulaire(el) {
+    const parcours = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const noeuds = [];
+    while (parcours.nextNode()) noeuds.push(parcours.currentNode);
+    const avant = norm(el.textContent);
+    let change = false;
+    for (const n of noeuds) {
+      const v = formulaire(n.nodeValue);
+      if (v !== n.nodeValue) { n.nodeValue = v; change = true; }
+    }
+    if (change && !el.hasAttribute("title")) el.title = "Form label (French): " + avant;
+    el.setAttribute("data-i18n-fait", "");
   }
 
   const exclu = (el) => el && el.closest && el.closest('[translate="no"], script, style, pre.brut, [data-i18n="non"]');
@@ -132,16 +196,20 @@
   function traduire(racine) {
     if (lang === "fr" || !racine) return;
     if (racine.nodeType === 3) {
-      if (exclu(racine.parentElement)) return;
+      if (exclu(racine.parentElement) || (racine.parentElement && racine.parentElement.closest('[data-i18n="formulaire"]'))) return;
       const v = remplacer(racine.nodeValue);
       if (v !== null && v !== racine.nodeValue) racine.nodeValue = v;
       return;
     }
-    if (racine.nodeType !== 1 || exclu(racine)) return;
+    if (racine.nodeType !== 1) return;
+    const form = racine.closest && racine.closest('[data-i18n="formulaire"]');
+    if (form) { if (!form.hasAttribute("data-i18n-fait")) traduireFormulaire(form); return; }
+    if (exclu(racine)) return;
     const pile = [racine];
     while (pile.length) {
       const el = pile.pop();
       if (el.nodeType !== 1) continue;
+      if (el.getAttribute("data-i18n") === "formulaire") { if (!el.hasAttribute("data-i18n-fait")) traduireFormulaire(el); continue; }
       if (el.getAttribute("translate") === "no" || el.tagName === "SCRIPT" || el.tagName === "STYLE") continue;
       if (traduireElement(el)) continue;
       const muet = collecte && silence !== null && silence.contains(el);
@@ -160,6 +228,8 @@
     for (const [k, v] of Object.entries(d.textes || {})) dico.textes.set(norm(k), v);
     for (const [k, v] of Object.entries(d.html || {})) dico.html.set(norm(k), v);
     dico.citations = Object.entries(d.citations || {});
+    for (const [k, v] of Object.entries(d.formulaires || {})) dico.formulaires.set(cleForm(k), v);
+    dico.rxForm = null;
     for (const [k, v] of Object.entries(d.motifs || {})) {
       // {nom} : n'importe quel texte ; {nom:regex} : texte qui suit l'expression (ex. {no:\\d\\d})
       const vars = [];
@@ -235,6 +305,7 @@
     lang,
     locale: LANGUES[lang].locale,
     t,
+    formulaire,
     pret,
     traduire,
     /* Ajoute lang=… à une URL de partage quand la page n'est pas en français */

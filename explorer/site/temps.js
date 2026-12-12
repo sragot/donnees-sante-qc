@@ -307,7 +307,7 @@ function rendreTheme() {
     if (r.page !== pageCourante) {
       h += fermer();
       pageCourante = r.page; blocCourant = null;
-      h += `<section class="bloc"><h3>Page ${esc(r.page)} – ${esc(r.titrePage)} ` +
+      h += `<section class="bloc"><h3>Page ${esc(r.page)} – <span data-i18n="formulaire">${esc(r.titrePage)}</span> ` +
         `<a class="brut" href="${esc(urlPage(refAnnee(r.fam), r.page))}">page brute ${esc(refAnnee(r.fam))}</a></h3>` +
         `<table class="form temps"><thead><tr><th>Description</th><th class="no">L.</th><th class="unite">Unité</th>` +
         (etat.col === "toutes" ? `<th>Colonne</th>` : "") +
@@ -315,13 +315,13 @@ function rendreTheme() {
     }
     if (r.bloc !== blocCourant) {
       blocCourant = r.bloc;
-      if (r.bloc) h += `<tr class="groupe"><td colspan="${ANNEES.length + 4 + (etat.col === "toutes")}">${esc(r.bloc)}</td></tr>`;
+      if (r.bloc) h += `<tr class="groupe"><td colspan="${ANNEES.length + 4 + (etat.col === "toutes")}" data-i18n="formulaire">${esc(r.bloc)}</td></tr>`;
     }
     const vals = ANNEES.map((a) => valeur(a, r.sidx));
     const serie = SER.ids[r.sidx];
-    h += `<tr><td class="lib"><a href="?${esc(new URLSearchParams({ vue: "serie", serie, portee: etat.portee, ...(etat.portee !== "quebec" ? { id: etat.id } : {}) }))}" title="Voir l'évolution de cette cellule">${esc(r.libelle)}</a></td>` +
+    h += `<tr><td class="lib"><a href="?${esc(new URLSearchParams({ vue: "serie", serie, portee: etat.portee, ...(etat.portee !== "quebec" ? { id: etat.id } : {}) }))}" title="Voir l'évolution de cette cellule"><span data-i18n="formulaire">${esc(r.libelle)}</span></a></td>` +
       `<td class="no">${String(r.ligne).padStart(2, "0")}</td><td class="unite">${esc(r.unite)}</td>` +
-      (etat.col === "toutes" ? `<td class="lib-col">${esc(r.entete)}</td>` : "") +
+      (etat.col === "toutes" ? `<td class="lib-col" data-i18n="formulaire">${esc(r.entete)}</td>` : "") +
       vals.map((v, i) => marquerRupture(celluleHTML(ANNEES[i], v), ANNEES[i])).join("") +
       `<td class="spark-td">${sparkline(vals.map((v) => (v.absente || v.ambigu || v.nonAdditif ? null : v.v)))}</td></tr>`;
   }
@@ -345,8 +345,8 @@ function rendreSerie() {
     <div class="code">${esc(DS.titre)} · Évolution d'une cellule</div>
     <div><span class="etiq">Première forme :</span> famille ${esc(fam0)}, page ${esc(page0)}, ligne ${esc(l0)}, colonne ${esc(c0)}</div>
     <div class="code etiq">Série ${esc(etat.serie)}</div></div>`;
-  h += `<h2 class="titre-page">${esc(i0.ligne)} · ${esc(i0.col)}</h2>`;
-  h += `<p class="sous-titre">${esc(i0.titre)}${i0.bloc ? " — " + esc(i0.bloc) : ""}</p>`;
+  h += `<h2 class="titre-page"><span data-i18n="formulaire">${esc(i0.ligne)}</span> · <span data-i18n="formulaire">${esc(i0.col)}</span></h2>`;
+  h += `<p class="sous-titre"><span data-i18n="formulaire">${esc(i0.titre)}</span>${i0.bloc ? ` — <span data-i18n="formulaire">${esc(i0.bloc)}</span>` : ""}</p>`;
   if (i0.unite) h += `<p class="sous-titre"><span class="etiq">Unité :</span> <strong>${esc(i0.unite)}</strong></p>`;
   h += graphique(ANNEES, nums, i0.unite);
   h += `<section class="bloc"><table class="form"><thead><tr><th>Exercice</th><th>Famille</th><th>Page</th>` +
@@ -359,7 +359,7 @@ function rendreSerie() {
       return;
     }
     h += `<tr><td>${a}</td><td>${esc(r.fam)}</td><td><a href="${esc(urlPage(a, r.page))}">${esc(r.page)}</a></td>` +
-      `<td class="no">${r.l}</td><td class="no">${r.c}</td><td>${esc(r.info.ligne)} · ${esc(r.info.col)}` +
+      `<td class="no">${r.l}</td><td class="no">${r.c}</td><td><span data-i18n="formulaire">${esc(r.info.ligne)}</span> · <span data-i18n="formulaire">${esc(r.info.col)}</span>` +
       `${r.rem ? `<br><small class="etiq">${esc(r.rem)}</small>` : ""}</td>${celluleHTML(a, r)}</tr>`;
   });
   h += `</tbody></table></section>`;
@@ -369,7 +369,7 @@ function rendreSerie() {
   h += notes();
   $("feuille").innerHTML = h;
   document.title = `${DS.titre} · ${i0.ligne} – ${nomEntite()}`;
-  if ($("ariane-detail")) $("ariane-detail").textContent = `${i0.ligne} · ${i0.col} · ${nomEntite()}`;
+  if ($("ariane-detail")) $("ariane-detail").innerHTML = `<span data-i18n="formulaire">${esc(i0.ligne)}</span> · <span data-i18n="formulaire">${esc(i0.col)}</span> · <span>${esc(nomEntite())}</span>`;
 }
 
 function notes() {

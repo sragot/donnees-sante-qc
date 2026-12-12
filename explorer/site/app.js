@@ -187,7 +187,9 @@ function remplirSelecteurs() {
 function libellePage(code) {
   const g = courant.gabarit;
   const p = g.pages[(g.alias || {})[code] || code];
-  const t = p && p.titre ? " – " + p.titre : "";
+  // titre traduit avant d'être coupé (version anglaise : règles « formulaires » de i18n.js)
+  const F = (x) => (window.I18N && window.I18N.formulaire ? window.I18N.formulaire(x) : x);
+  const t = p && p.titre ? " – " + F(p.titre) : "";
   return `Page ${code}${t}`.slice(0, 110);
 }
 
@@ -280,16 +282,16 @@ function rendre() {
       ${etat.portee !== "etab" ? `<span class="etiq"> · établissements agrégés :</span> ${courant.etabs.length}` : ""}</div>
     <div class="code etiq">Famille de formulaire ${esc(ann.famille)}</div>
   </div>`;
-  h += `<h2 class="titre-page" translate="no">${esc(s.titre || "")}</h2>`;
+  h += `<h2 class="titre-page" translate="no" data-i18n="formulaire">${esc(s.titre || "")}</h2>`;
   if (!s.blocs.length) h += `<p class="charge">Aucune donnée pour cette page.</p>`;
   for (const b of s.blocs) {
     const mu = b.hors ? { mode: "bloc", unite: "" } : modeUnites(etat.page, b);
     const uniteBloc = mu.mode === "bloc" && mu.unite ? ` <span class="u">Unité : ${esc(mu.unite)}</span>` : "";
     h += `<section class="bloc${b.hors ? " hors" : ""}">`;
-    if (b.titre || uniteBloc) h += `<h3><span translate="no">${esc(b.titre || "")}</span>${uniteBloc}</h3>`;
+    if (b.titre || uniteBloc) h += `<h3><span translate="no" data-i18n="formulaire">${esc(b.titre || "")}</span>${uniteBloc}</h3>`;
     h += `<table class="form"><thead><tr><th>Description</th><th class="no">Ligne</th>`;
     if (mu.mode === "ligne") h += `<th class="unite">Unité</th>`;
-    for (const c of b.colonnes) h += `<th translate="no">${esc(b.entetes[c] || "")}</th>`;
+    for (const c of b.colonnes) h += `<th translate="no" data-i18n="formulaire">${esc(b.entetes[c] || "")}</th>`;
     h += `</tr><tr class="nums"><th></th><th class="no"></th>`;
     if (mu.mode === "ligne") h += `<th></th>`;
     for (const c of b.colonnes)
@@ -298,10 +300,10 @@ function rendre() {
     let groupe = null;
     for (const l of b.lignes) {
       if (l.groupe && l.groupe !== groupe) {
-        h += `<tr class="groupe" translate="no"><td colspan="${b.colonnes.length + 2 + (mu.mode === "ligne")}">${esc(l.groupe)}</td></tr>`;
+        h += `<tr class="groupe" translate="no" data-i18n="formulaire"><td colspan="${b.colonnes.length + 2 + (mu.mode === "ligne")}">${esc(l.groupe)}</td></tr>`;
       }
       groupe = l.groupe;
-      h += `<tr><td class="lib" translate="no">${esc(l.libelle || `Ligne ${l.no}`)}</td><td class="no">${String(l.no).padStart(2, "0")}</td>`;
+      h += `<tr><td class="lib" translate="no" data-i18n="formulaire">${esc(l.libelle || `Ligne ${l.no}`)}</td><td class="no">${String(l.no).padStart(2, "0")}</td>`;
       if (mu.mode === "ligne") h += `<td class="unite">${esc(uniteCellule(etat.page, l.no, b.colonnes[0]))}</td>`;
       for (const c of b.colonnes)
         h += valeurHTML(cells[`${l.no}.${c}`], `${l.no}.${c}`, b.hors ? "" : uniteCellule(etat.page, l.no, c), mu.mode === "cellule");

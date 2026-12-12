@@ -25,10 +25,18 @@ Le texte français des pages et des scripts sert de clé (à la manière de gett
 - `html` : contenu HTML d'un paragraphe mêlant texte et balises (liens, `<code>`, `<strong>`) → HTML anglais.
   Un élément à `id` (ex. `<span id="version">`) y est vide : son contenu, rempli par le script, est gardé ;
 - `citations` : remplacements de sous-chaînes appliqués aux références APA et BibTeX (bouton « Citer »).
+- `formulaires` : expressions des libellés officiels des formulaires (titres de pages, colonnes, lignes des
+  gabarits), appliquées aux éléments marqués `data-i18n="formulaire"`. Ces libellés ont des centaines de
+  variantes, souvent abîmées par l'OCR : chaque expression est remplacée là où elle apparaît, la plus longue
+  d'abord, sans tenir compte de la casse (le texte TOUT EN MAJUSCULES reste en majuscules ; tirets, barres
+  obliques et apostrophes souples). Pour corriger une tournure, ajouter une expression plus longue. Le libellé
+  français d'origine est affiché en infobulle. Ne jamais mettre une expression dont la traduction contient
+  le mot source seul et peut se relire comme du français (ex. « an » : les sorties ne sont pas retraduites,
+  mais le texte anglais d'une autre source le serait).
 
-Ce qui n'est **pas** traduit : tout élément marqué `translate="no"` (libellés officiels des formulaires dans
-l'explorateur page par page, références de citation), et tout texte absent de `en.json` (noms d'établissements,
-de régions, codes et libellés des centres d'activités, libellés du formulaire repris dans les autres pages).
+Ce qui n'est **pas** traduit : tout élément marqué `translate="no"` sans `data-i18n="formulaire"` (références
+de citation), et tout texte absent de `en.json` (noms d'établissements, de régions, codes et libellés des
+centres d'activités).
 Les exports CSV gardent leurs noms de colonnes et remarques en français. Les nombres et les dates suivent la
 langue (`1 234,5` / `1,234.5`).
 

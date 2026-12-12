@@ -1,8 +1,10 @@
 # Glossaire FR → EN de l'interface (à valider par Samuel)
 
 Termes spécialisés utilisés dans `en.json`. Statut : **proposé** (à valider), **validé** (confirmé par Samuel).
-Les libellés officiels des formulaires (AS-485, centres d'activités du MGF, titres de pages) restent en
-français : le MSSS n'en publie pas de version anglaise. Les noms d'établissements et de régions ne sont pas traduits.
+Les libellés des formulaires AS-485 (titres de pages, colonnes, lignes) sont traduits depuis le 11 déc. 2026
+(demande de Samuel) par la section « formulaires » de `en.json`, avec ces mêmes termes ; le libellé français
+officiel reste en infobulle, car le MSSS n'en publie pas de version anglaise. Les libellés des centres
+d'activités du MGF et les noms d'établissements et de régions ne sont pas traduits.
 
 Sources consultées le 11 décembre 2026. « Usage CISSS » = pages anglaises des établissements du réseau
 (traductions officielles des établissements, pas du MSSS). Le MSSS ne publie pas ses rapports statistiques
